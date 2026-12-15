@@ -14,7 +14,7 @@ const vm = require("vm");
 const CONFIG = {
   ORIGIN: "https://coorocket.github.io/jstars", // new domain: change only this value
   LASTMOD: "2026-11-23", // fixed string (date of the PR); never read the clock
-  ASSET_VERSION: "20261123-1", // styles.css?v= / app.js?v=
+  ASSET_VERSION: "20261215-1", // styles.css?v= / app.js?v=
   GA_ID: "", // empty: no gtag script is loaded
   INSTAGRAM_URL: "", // empty: no Instagram button; WeChat stays the zh-TW primary button
 };
@@ -219,14 +219,16 @@ function buildLlmsTxt() {
 
 ## Facts
 - Service area: all of Seoul, South Korea (on-site)
-- Languages: Korean, Chinese (Simplified and Traditional)
+- Interpreting languages: Korean and Mandarin Chinese only (no Cantonese, Taiwanese or English interpreting). For clients from Taiwan and Hong Kong, wording familiar to them is chosen. Pages for visitors are in Simplified Chinese, Traditional Chinese (one page for Taiwan and Hong Kong) and English
 - Interpreting mode: consecutive only (no simultaneous interpreting)
-- Price: from KRW 30,000 per hour. Long-term work by arrangement
-- Team: a lead interpreter and three partner interpreters; up to five on the same day
+- Price for individual visitors: from KRW 30,000 per hour; the minimum hours and the total are confirmed in the quote
+- Price for Korean businesses booking per job: from KRW 30,000 per hour, 2-hour base. Long-term contracts and events by arrangement
+- Payment of interpreting fees: WeChat Pay, Alipay, bank transfer or cash. Clinic and shop charges are separate. Tax invoices (세금계산서) for business clients
+- Team: 1 lead interpreter, 2 in-house interpreters and 5 interpreters on Jstar's internal roster (8 in total). Assigned after checking availability by date and field; up to 8 can be placed at the same time, all consecutive
 - Reply hours: 08:30–20:30 Korea time
-- Free pre-consultation before booking (video call available)
-- Triple check: treatment or scope and cost are confirmed at consultation, before it starts and before payment
-- Interpreters do not give medical advice and do not decide for the client
+- Free pre-consultation before booking (video call available). An inquiry is a request, not a confirmed booking
+- Interpreting with accountability, through a triple check: the request and items are noted at consultation, the scope and extra conditions are rechecked before it starts, and the items and amounts are checked with the client before payment. Simple follow-up questions afterwards are handled by the interpreter who was there
+- Interpreters do not give medical or legal advice and do not decide for the client. Jstar does not guarantee treatment outcomes, business results or the final amount charged
 
 ## Pages
 - [简体中文](${ORIGIN}/): 面向来韩国的个人客人。医美·皮肤科·个人色彩·商务·VIP 陪同翻译

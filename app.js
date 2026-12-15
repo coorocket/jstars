@@ -16,11 +16,11 @@
       nav: { services: "服务", approach: "三个坚持", rates: "费用", faq: "FAQ", contact: "微信咨询" },
       hero: {
         eyebrow: "首尔 · 韩国医美中文陪同翻译｜个人色彩·商务·VIP 私人陪同",
-        title: "在韩国，<br>不因为语言吃亏。",
-        lead: "当下没听懂、没问清楚，回国才后悔，这种事不该发生。",
+        title: "重要的决定，<br>先把细节问清楚。",
+        lead: "从看诊到商务洽谈，口译员会帮您追问不清楚的地方，在付款或确认条件前逐项核对。",
         step1: { label: "咨询时", text: "项目与费用，确认第一次" },
         step2: { label: "进行前", text: "开始之前，确认第二次" },
-        step3: { label: "付款前", text: "按谈好的内容付款，确认第三次" },
+        step3: { label: "付款前", text: "逐项核对项目与金额，确认第三次" },
         primary: "加微信・免费事前咨询",
         note: "委托之前，先申请免费事前咨询。回复时间 08:30~20:30（韩国时间）。",
         secondaryHref: "assets/checklist-zh.pdf",
@@ -60,22 +60,22 @@
         title: "Jstar 的<br>三个坚持",
         lead: "翻译的目的，是让你听懂之后自己做决定。",
         point1: { title: "不捏造", body: "不存在的事实不会说，医生与对方的说明照实转达。" },
-        point2: { title: "三重确认", body: "项目与费用在咨询时、进行前、付款前各确认一次，按谈好的内容付款。" },
-        point3: { title: "责任口译", body: "结束后的简单追加提问，由了解现场的同一位翻译继续协助。" },
+        point2: { title: "三重确认", body: "咨询时整理需求与项目，开始前再确认范围与追加条件，付款前与您逐项核对项目与金额。" },
+        point3: { title: "负责任的口译", body: "结束后的简单追加提问，由了解现场的同一位翻译继续协助。" },
         quote: "一句话可以被翻译，但一次医疗决定需要被真正理解。",
         flow: { patient: "客户需求", interpreter: "专业口译", clinic: "医疗说明" }
       },
       interpreter: {
         title: "陪你去的人是谁？",
         body: "赴韩留学后定居韩国，2007年起从事中韩口译的现任医疗翻译。2015年曾在中国访问团拜会韩国地方政府时担任市长随行口译，如今往来于医院咨询室与商务会议现场。",
-        body2: "代表翻译与 3 位协力翻译，同一天最多可安排 5 位。使用语言：韩语、中文（简体・繁体）。",
+        body2: "代表翻译 1 位、专属翻译 2 位，以及在 Jstar 内部登记的翻译 5 位。按日期与领域确认可安排的人选后指派，同一时段最多可安排 8 位，均为交替传译。现场口译语言为韩语与普通话；面向台湾、香港客人时，选用对方熟悉的用语。",
         imageAlt: "口译员在医院前台为客户说明预约行程"
       },
       process: {
         kicker: "HOW IT WORKS", title: "流程，三个步骤", lead: "先告诉我们服务项目、日期与地点，我们先确认可安排的翻译与费用。",
         step1: { title: "免费事前咨询", body: "服务项目・日期・地点・人数（可视频）" },
         step2: { title: "确认翻译与费用", body: "先说明范围与费用，确认后才开始" },
-        step3: { title: "现场陪同与责任口译", body: "结束后的简单提问也继续协助" },
+        step3: { title: "现场陪同与负责任的口译", body: "结束后的简单提问也继续协助" },
         privacy: { title: "隐私从第一次咨询开始", body: "个人资料、就诊信息与现场沟通内容均按保密原则处理，仅用于本次服务安排。" },
         promise: { title: "我们的承诺", p1: { title: "不夸大、不省略", body: "如实传达医生的说明，不添加、不美化。" }, p2: { title: "不替您做决定", body: "口译员不提供医疗建议，治疗与费用由您与医生决定。" }, p3: { title: "先说清，再开始", body: "范围与报价确认后才开始服务。" } }
       },
@@ -83,7 +83,7 @@
         title: "费用",
         r1: { name: "基本", price: "每小时 ₩30,000 起", note: "约 ¥150" },
         r2: { name: "长期・全程陪同", price: "另行协商", note: "多日行程、VIP 私人随行" },
-        note: "换算为固定参考值，以韩元为准。付款：现金（可用各国货币）、微信支付等。提供交替传译，不提供同声传译。"
+        note: "以上为口译费，不含医院・店铺本身的费用。口译费付款：微信支付、支付宝、银行转账、现金；企业客户可开具韩国税务发票。最低时长与总额在报价时确认。换算为固定参考值，以韩元为准。提供交替传译，不提供同声传译。"
       },
       cases: {
         item1: { imageAlt: "皮肤科医生说明术后护理，口译员在旁传达" },
@@ -92,31 +92,31 @@
         kicker: "SELECTED SCENARIOS", title: "我们常陪同的场合", lead: "第一则为实际经验，医院与客人信息不公开。",
         case1: { title: "皮肤科咨询", body: "柜台把项目剂量写得比客人要的多。付款前发现并请院方更正，最后只结了客人要的项目与费用。", result: "重点：付款前再确认一次" },
         case2: { title: "整形外科术前与复诊", body: "术前与复诊最怕漏掉风险和护理要点。我们准确传达风险、预期与术后护理，并在结束前与您再次确认理解一致。", result: "重点：风险信息不遗漏" },
-        case3: { title: "结束之后", body: "回到住处才想到的问题，由了解现场的同一位翻译继续协助。", result: "重点：责任口译" }
+        case3: { title: "结束之后", body: "回到住处才想到的问题，由了解现场的同一位翻译继续协助。", result: "重点：负责任的口译" }
       },
       faq: {
-        kicker: "FAQ", title: "咨询前，<br>您可能想知道", lead: "没有找到答案？可以先发送科室、日期和地点，我们会确认后回复。", action: "直接咨询",
+        kicker: "FAQ", title: "咨询前，<br>您可能想知道", lead: "没有找到答案？可以先发送服务项目、日期和地点，我们会确认后回复。", action: "直接咨询",
         q1: "医疗陪同口译覆盖哪些环节？", a1: "可覆盖初诊、检查说明、项目或手术咨询、术前沟通、术后复诊与护理说明，按实际需要安排。",
-        q2: "可以当天或紧急安排吗？", a2: "可以先提交时间、地点与科室，我们会优先确认可用口译员并尽快回复。是否可安排以当日档期为准。",
-        q3: "费用怎么算？", a3: "每小时 ₩30,000 起，按时间、地点、难度与事前准备报价；长期或全程陪同另行协商。确认后才开始。",
+        q2: "可以当天或紧急安排吗？", a2: "可以先提交服务项目、日期和开始时间、地点，我们会优先确认可用口译员并尽快回复。是否可安排以当日档期为准。",
+        q3: "费用怎么算？", a3: "每小时 ₩30,000 起，按时间、地点、难度与事前准备报价，最低时长与总额在报价时确认；长期或全程陪同另行协商。确认后才开始。",
         q4: "如何保护就诊信息？", a4: "口译员遵循保密原则，个人资料和诊疗内容仅用于服务安排与现场沟通，不对外公开。",
         q5: "用翻译 App 不行吗？", a5: "问路、点餐用 App 就够了。但项目、剂量、费用、同意书这类说错就有损失的内容，需要有人当场确认双方理解一致。",
         q6: "医疗文件也可以翻译吗？", a6: "支持诊断书、检查报告、同意书、术后指导等中韩翻译。请先发送文件类型与页数确认范围。",
         q7: "口译员会给我医疗建议吗？", a7: "不会。口译员只负责准确传达，不提供医疗建议，也不替医生或您做决定。治疗与费用由您与医生决定。",
         q8: "会不会省略或美化医生说的话？", a8: "不会。我们遵循不夸大、不省略的原则，保留医生说明的专业边界。",
         q9: "我不知道该问什么，怎么办？", a9: "可以先告诉我们就诊目的与顾虑，我们协助整理需要向医生确认的问题清单。",
-        q10: "结束后还能再问吗？", a10: "可以。简单的追加提问由同一位翻译继续协助（责任口译）。",
+        q10: "结束后还能再问吗？", a10: "可以。简单的追加提问由同一位翻译继续协助（负责任的口译）。",
         q11: "出发前可以先视频咨询吗？", a11: "可以。来韩国之前可先用视频做免费事前咨询。"
       },
       contact: {
         checklistHref: "assets/checklist-zh.pdf", checklist: "免费下载《就诊前问题清单》（PDF）",
         kicker: "START A CONVERSATION", title: "委托之前，<br>先申请免费事前咨询。", lead: "发来「服务项目／日期／地点／人数」，先确认可安排的翻译与费用。回复时间 08:30~20:30（韩国时间）。",
-        templateLabel: "可直接复制这段咨询模板", template: "服务项目：<br>日期・时间：<br>地点：<br>人数：<br>需要的范围：", templateText: "服务项目：\n日期・时间：\n地点：\n人数：\n需要的范围：",
-        copy: "复制", wechat: "打开微信二维码", email: "发送邮件", qrAlt: "Jstar 微信二维码", qrTitle: "微信扫码咨询", qrBody: "添加后发送科室、时间与地点"
+        templateLabel: "可直接复制这段咨询模板", template: "服务项目：<br>日期和开始时间（韩国时间）：<br>地点：<br>预计时长：<br>人数：", templateText: "服务项目：\n日期和开始时间（韩国时间）：\n地点：\n预计时长：\n人数：",
+        copy: "复制", wechat: "打开微信二维码", email: "发送邮件", qrAlt: "Jstar 微信二维码", qrTitle: "微信扫码咨询", qrBody: "添加后发送服务项目、日期与地点"
       },
       footer: { summary: "首尔 · 韩国中文陪同翻译" },
       mobile: { email: "邮件", wechat: "微信咨询" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "扫码添加微信", lead: "发送科室、日期与地点，我们会确认档期与服务范围。", tip: "委托之前，先申请免费事前咨询。", download: "保存二维码" },
+      modal: { kicker: "WECHAT CONSULTATION", title: "扫码添加微信", lead: "发送服务项目、日期与地点，我们会确认档期与服务范围。", tip: "委托之前，先申请免费事前咨询。", download: "保存二维码" },
       toast: { copied: "咨询模板已复制" }
     },
     "zh-TW": {
@@ -130,11 +130,11 @@
       nav: { services: "服務", approach: "三個堅持", rates: "費用", faq: "FAQ", contact: "微信諮詢" },
       hero: {
         eyebrow: "首爾 · 韓國醫美中文隨行口譯｜個人色彩·商務·VIP 私人陪同",
-        title: "在韓國，<br>不因為語言而吃虧。",
-        lead: "當下沒聽懂、沒問清楚，回國才後悔，這種事不該發生。",
+        title: "重要的決定，<br>先把細節問清楚。",
+        lead: "從看診到商務洽談，口譯員會協助您追問不清楚的地方，並在付款或確認條件前逐項核對。",
         step1: { label: "諮詢時", text: "項目與費用，確認第一次" },
         step2: { label: "進行前", text: "開始之前，確認第二次" },
-        step3: { label: "付款前", text: "照談好的內容付款，確認第三次" },
+        step3: { label: "付款前", text: "逐項核對項目與金額，確認第三次" },
         primary: "加微信・免費事前諮詢",
         instagram: "IG 私訊・免費事前諮詢",
         note: "委託之前，先申請免費事前諮詢。回覆時間 08:30~20:30（韓國時間）。",
@@ -175,22 +175,22 @@
         title: "Jstar 的<br>三個堅持",
         lead: "口譯的目的，是讓你聽懂之後自己做決定。",
         point1: { title: "不捏造", body: "不存在的事實不會說，醫師與對方的說明照實轉達。" },
-        point2: { title: "三重確認", body: "項目與費用在諮詢時、進行前、付款前各確認一次，照談好的內容付款。" },
-        point3: { title: "責任口譯", body: "結束後的簡單追加提問，由了解現場的同一位口譯員繼續協助。" },
+        point2: { title: "三重確認", body: "諮詢時整理需求與項目，開始前再確認範圍與追加條件，付款前與您逐項核對項目與金額。" },
+        point3: { title: "負責任的口譯", body: "結束後的簡單追加提問，由了解現場的同一位口譯員繼續協助。" },
         quote: "一句話可以被翻譯，但一次醫療決定需要被真正理解。",
         flow: { patient: "客戶需求", interpreter: "專業口譯", clinic: "醫療說明" }
       },
       interpreter: {
         title: "陪你去的人是誰？",
         body: "赴韓留學後定居韓國，2007年起從事中韓口譯的現任醫療口譯員。2015年曾在中國訪問團拜會韓國地方政府時擔任市長隨行口譯，如今往來於醫院諮詢室與商務會議現場。",
-        body2: "代表口譯員與 3 位協力口譯員，同一天最多可安排 5 位。使用語言：韓語、中文（繁體・簡體，熟悉台灣用語）。",
+        body2: "代表口譯員 1 位、專屬口譯員 2 位，以及在 Jstar 內部登錄的口譯員 5 位。依日期與領域確認可安排的人選後指派，同一時段最多可安排 8 位，皆為逐步口譯。依台灣與香港客戶的用語習慣，選用合適的詞彙。現場口譯語言為韓語與普通話。",
         imageAlt: "口譯員在醫院櫃檯為客戶說明預約行程"
       },
       process: {
         kicker: "HOW IT WORKS", title: "流程，三個步驟", lead: "先告訴我們服務項目、日期與地點，我們先確認可安排的口譯員與費用。",
         step1: { title: "免費事前諮詢", body: "服務項目・日期・地點・人數（可視訊）" },
         step2: { title: "確認口譯員與費用", body: "先說明範圍與費用，確認後才開始" },
-        step3: { title: "現場陪同與責任口譯", body: "結束後的簡單提問也繼續協助" },
+        step3: { title: "現場陪同與負責任的口譯", body: "結束後的簡單提問也繼續協助" },
         privacy: { title: "隱私從第一次諮詢開始", body: "個人資料、就診資訊與現場溝通內容均依保密原則處理，僅用於本次服務安排。" },
         promise: { title: "我們的承諾", p1: { title: "不誇大、不省略", body: "如實傳達醫生的說明，不增添、不美化。" }, p2: { title: "不替您做決定", body: "口譯員不提供醫療建議，治療與費用由您與醫生決定。" }, p3: { title: "先說清，再開始", body: "範圍與報價確認後才開始服務。" } }
       },
@@ -198,7 +198,7 @@
         title: "費用",
         r1: { name: "基本", price: "每小時 ₩30,000 起", note: "約 NT$750・HK$180" },
         r2: { name: "長期・全程陪同", price: "另行協議", note: "多日行程、VIP 私人隨行" },
-        note: "換算為固定參考值，以韓元為準。付款：現金（可用各國貨幣）、微信支付等。提供逐步口譯，不提供同步口譯。"
+        note: "以上為口譯費，不含醫院・店家本身的費用。口譯費付款：微信支付、支付寶、銀行轉帳、現金；企業客戶可開立韓國稅務發票。最低時數與總額於報價時確認。換算為固定參考值，以韓元為準。提供逐步口譯，不提供同步口譯。"
       },
       cases: {
         item1: { imageAlt: "皮膚科醫師說明術後護理，口譯員在旁傳達" },
@@ -207,31 +207,31 @@
         kicker: "SELECTED SCENARIOS", title: "我們常陪同的場合", lead: "第一則為實際經驗，醫院與客人資訊不公開。",
         case1: { title: "皮膚科諮詢", body: "櫃檯把項目劑量寫得比客人要的多。付款前發現並請院方更正，最後只結了客人要的項目與費用。", result: "重點：付款前再確認一次" },
         case2: { title: "整形外科術前與複診", body: "術前與複診最怕漏掉風險和護理要點。我們準確傳達風險、預期與術後護理，並在結束前與您再次確認理解一致。", result: "重點：風險資訊不遺漏" },
-        case3: { title: "結束之後", body: "回到住處才想到的問題，由了解現場的同一位口譯員繼續協助。", result: "重點：責任口譯" }
+        case3: { title: "結束之後", body: "回到住處才想到的問題，由了解現場的同一位口譯員繼續協助。", result: "重點：負責任的口譯" }
       },
       faq: {
-        kicker: "FAQ", title: "諮詢前，<br>您可能想知道", lead: "沒有找到答案？可以先傳送科別、日期和地點，我們會確認後回覆。", action: "直接諮詢",
+        kicker: "FAQ", title: "諮詢前，<br>您可能想知道", lead: "沒有找到答案？可以先傳送服務項目、日期和地點，我們會確認後回覆。", action: "直接諮詢",
         q1: "醫療陪同口譯涵蓋哪些環節？", a1: "可涵蓋初診、檢查說明、療程或手術諮詢、術前溝通、術後複診與護理說明，依實際需要安排。",
-        q2: "可以當天或緊急安排嗎？", a2: "可以先提供時間、地點與科別，我們會優先確認可用口譯員並儘快回覆。是否可安排以當日檔期為準。",
-        q3: "費用怎麼算？", a3: "每小時 ₩30,000 起，依時間、地點、難度與事前準備報價；長期或全程陪同另行協議。確認後才開始。",
+        q2: "可以當天或緊急安排嗎？", a2: "可以先提供服務項目、日期與開始時間、地點，我們會優先確認可用口譯員並儘快回覆。是否可安排以當日檔期為準。",
+        q3: "費用怎麼算？", a3: "每小時 ₩30,000 起，依時間、地點、難度與事前準備報價，最低時數與總額於報價時確認；長期或全程陪同另行協議。確認後才開始。",
         q4: "如何保護就診資訊？", a4: "口譯員遵循保密原則，個人資料和診療內容僅用於服務安排與現場溝通，不對外公開。",
         q5: "用翻譯 App 不行嗎？", a5: "問路、點餐用 App 就夠了。但項目、劑量、費用、同意書這類說錯就有損失的內容，需要有人當場確認雙方理解一致。",
         q6: "醫療文件也可以翻譯嗎？", a6: "支援診斷書、檢查報告、同意書、術後指導等中韓翻譯。請先傳送文件類型與頁數確認範圍。",
         q7: "口譯員會給我醫療建議嗎？", a7: "不會。口譯員只負責準確傳達，不提供醫療建議，也不替醫生或您做決定。治療與費用由您與醫生決定。",
         q8: "會不會省略或美化醫生說的話？", a8: "不會。我們遵循不誇大、不省略的原則，保留醫生說明的專業邊界。",
         q9: "我不知道該問什麼，怎麼辦？", a9: "可以先告訴我們就診目的與顧慮，我們協助整理需要向醫生確認的問題清單。",
-        q10: "結束後還能再問嗎？", a10: "可以。簡單的追加提問由同一位口譯員繼續協助（責任口譯）。",
+        q10: "結束後還能再問嗎？", a10: "可以。簡單的追加提問由同一位口譯員繼續協助（負責任的口譯）。",
         q11: "出發前可以先視訊諮詢嗎？", a11: "可以。來韓國之前可先用視訊做免費事前諮詢。"
       },
       contact: {
         checklistHref: "assets/checklist-zh.pdf", checklist: "免費下載《就診前問題清單》（PDF）",
         kicker: "START A CONVERSATION", title: "委託之前，<br>先申請免費事前諮詢。", lead: "傳來「服務項目／日期／地點／人數」，先確認可安排的口譯員與費用。回覆時間 08:30~20:30（韓國時間）。",
-        templateLabel: "可直接複製這段諮詢模板", template: "服務項目：<br>日期・時間：<br>地點：<br>人數：<br>需要的範圍：", templateText: "服務項目：\n日期・時間：\n地點：\n人數：\n需要的範圍：",
-        copy: "複製", wechat: "開啟微信QR Code", email: "寄送郵件", qrAlt: "Jstar 微信QR Code", qrTitle: "微信掃碼諮詢", qrBody: "加入後傳送科別、時間與地點"
+        templateLabel: "可直接複製這段諮詢模板", template: "服務項目：<br>日期與開始時間（韓國時間）：<br>地點：<br>預計時長：<br>人數：", templateText: "服務項目：\n日期與開始時間（韓國時間）：\n地點：\n預計時長：\n人數：",
+        copy: "複製", wechat: "開啟微信QR Code", email: "寄送郵件", qrAlt: "Jstar 微信QR Code", qrTitle: "微信掃碼諮詢", qrBody: "加入後傳送服務項目、日期與地點"
       },
       footer: { summary: "首爾 · 韓國中文隨行口譯" },
       mobile: { email: "郵件", wechat: "微信諮詢" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "掃碼加入微信好友", lead: "傳送科別、日期與地點，我們會確認檔期與服務範圍。", tip: "委託之前，先申請免費事前諮詢。", download: "儲存QR Code" },
+      modal: { kicker: "WECHAT CONSULTATION", title: "掃碼加入微信好友", lead: "傳送服務項目、日期與地點，我們會確認檔期與服務範圍。", tip: "委託之前，先申請免費事前諮詢。", download: "儲存QR Code" },
       toast: { copied: "諮詢模板已複製" }
     },
     ko: {
@@ -245,11 +245,11 @@
       nav: { services: "업종별 통역", process: "부르는 법", rates: "요금", interpreter: "통역사", faq: "FAQ", contact: "위챗 상담" },
       hero: {
         eyebrow: "서울 중국어 통역사 호출 · 병원 의료통역·뷰티샵·기업 현장",
-        title: "중국 손님이 오는 날,<br>목적을 돕는 통역사를<br>불러 주세요.",
-        lead: "번역 앱으로 상담하다가 손님이 그냥 돌아간 적, 있으시죠?",
+        title: "중국 고객 상담이 잡혔는데,<br>중국어 담당자가<br>없으신가요?",
+        lead: "병원 상담부터 바이어 미팅까지, 필요한 날에 통역사를 부르세요. 조건이 모호하면 다시 묻고, 양쪽이 같은 뜻으로 이해했는지 확인합니다.",
         step1: { label: "필요한 날, 필요한 시간만", text: "중국어 직원을 따로 뽑지 않아도 됩니다." },
         step2: { label: "자료를 미리 읽고 갑니다", text: "가격표·동의서를 먼저 받아 현장에서 말이 막히지 않습니다." },
-        step3: { label: "쓰리 필터링, 세 번 확인합니다", text: "상담 때, 진행 전, 결제 전. 합의한 내용 그대로 결제됩니다." },
+        step3: { label: "쓰리 필터링, 세 번 확인합니다", text: "상담 때 요청 정리, 시작 전 범위 재확인, 결제 전 항목과 금액 대조." },
         primary: "무료 사전 상담 (문자)",
         note: "의뢰 전 무료 사전 상담을 신청해 보세요. 답장 08:30~20:30",
         point1: "없는 사실을 지어내지 않습니다",
@@ -285,7 +285,7 @@
         title: "직원 채용, 번역 앱,<br>통역사 호출",
         col1: "중국어 직원 채용", col2: "번역 앱", col3: "통역사 호출",
         row1: { label: "비용", a: "매달 고정", b: "거의 없음", c: "부른 시간만큼" },
-        row2: { label: "맞는 경우", a: "중국 손님이 매일 올 때", b: "길 안내, 간단한 인사", c: "상담·동의·계약처럼 틀리면 안 될 때" },
+        row2: { label: "맞는 경우", a: "중국 손님이 매일 올 때", b: "간단한 인사·안내", c: "비용·동의·계약 조건을 현장에서 다시 확인해야 할 때" },
         row3: { label: "준비", a: "채용·교육 기간", b: "없음", c: "자료를 미리 보내면 읽고 감" },
         row4: { label: "확인", a: "직원 역량에 따라", b: "확인하기 어려움", c: "상담 때·진행 전·결제 전 세 번" }
       },
@@ -294,8 +294,8 @@
         title: "제이스타가 지키는<br>세 가지",
         lead: "통역은 양쪽이 충분히 이해하고, 원하는 목적을 이루게 하는 일입니다.",
         point1: { title: "없는 사실을 지어내지 않습니다", body: "의뢰인의 목적을 돕되, 양쪽의 말을 사실 그대로 옮깁니다." },
-        point2: { title: "쓰리 필터링", body: "내용과 비용을 상담 때, 진행 전, 결제 전 세 번 확인해 합의한 그대로 결제되게 합니다." },
-        point3: { title: "책임통역", body: "끝난 뒤 생기는 간단한 추가 문의는 현장을 아는 담당 통역사가 이어서 돕습니다." },
+        point2: { title: "쓰리 필터링", body: "상담 때 요청과 항목을 정리하고, 시작 전 범위와 추가 조건을 다시 확인하고, 결제 전 항목과 금액을 함께 대조합니다. 기업 미팅이라면 의제, 수량·단가·납기, 합의 사항 순으로 확인합니다." },
+        point3: { title: "책임 있는 통역", body: "끝난 뒤 생기는 간단한 추가 문의는 현장을 아는 담당 통역사가 이어서 돕습니다." },
         quote: "통역은 사람의 언어입니다. 양쪽이 충분히 이해해야 목적을 이룹니다.",
         flow: { patient: "손님의 요구", interpreter: "전문 통역", clinic: "업체의 설명" }
       },
@@ -303,21 +303,21 @@
         kicker: "HOW IT WORKS", title: "부르는 법, 3단계", lead: "업종, 날짜, 장소만 먼저 알려 주세요. 가능한 통역사와 비용을 먼저 확인해 드립니다.",
         step1: { title: "무료 사전 상담", body: "업종 · 날짜 · 장소 · 손님 인원" },
         step2: { title: "통역사·견적 확인", body: "범위와 비용을 먼저 안내" },
-        step3: { title: "현장 통역과 책임통역", body: "끝난 뒤 간단한 추가 문의까지" },
+        step3: { title: "현장 통역과 책임 있는 통역", body: "끝난 뒤 간단한 추가 문의까지" },
         privacy: { title: "첫 문의부터 지키는 개인정보", body: "개인정보, 진료 정보와 현장 대화는 비밀유지 원칙에 따라 이번 서비스 진행 목적으로만 처리합니다." },
         promise: { title: "우리의 약속", p1: { title: "부풀리지 않고, 빼지 않습니다", body: "의료진의 설명을 있는 그대로 전하며 더하거나 미화하지 않습니다." }, p2: { title: "대신 결정하지 않습니다", body: "통역사는 의료 조언을 하지 않으며, 결정은 손님과 업체가 합니다." }, p3: { title: "먼저 설명하고, 그다음 시작합니다", body: "범위와 견적을 확인한 뒤 서비스를 시작합니다." } }
       },
       rates: {
         title: "이용 방식과 요금",
-        r1: { name: "건별 호출", price: "시간당 3만원부터", note: "최소 3시간" },
+        r1: { name: "건별 호출", price: "시간당 3만원부터", note: "기본 2시간" },
         r2: { name: "장기 계약", price: "별도 협의", note: "요일·시간을 정해 두고 부르는 방식" },
         r3: { name: "행사·프로젝트", price: "견적", note: "전시회, 상담회, 촬영, VIP 수행" },
-        note: "세금계산서 발행 가능 · 순차 통역 전문(동시통역은 하지 않습니다) · 서울 전역"
+        note: "통역료 결제: 위챗페이·알리페이·계좌송금·현금 · 기업 고객 세금계산서 발행 가능 · 순차 통역 전문(동시통역은 하지 않습니다) · 서울 전역"
       },
       interpreter: {
         title: "누가 가나요?",
         body: "한국 유학 뒤 정착해 2007년부터 통역 현장을 지켜 온 현업 의료통역사입니다. 2015년 중국 방문단의 지방정부 방문 때 시장 수행 통역을 맡았고, 병원 상담실과 기업 미팅 현장을 오가고 있습니다.",
-        body2: "대표 통역사와 협력 통역사 3명이 함께하며, 같은 날 최대 5명까지 배정할 수 있습니다.",
+        body2: "대표 통역사 1명, 전속 통역사 2명, 제이스타에 등록된 통역사 5명이 함께합니다. 일정과 분야별로 가능 여부를 확인한 뒤 배정하며, 같은 시간대에 최대 8명까지 배치할 수 있습니다(모두 순차 통역). 통역 언어는 한국어와 표준중국어이며, 대만·홍콩 손님에게는 익숙한 표현과 단어를 골라 씁니다.",
         imageAlt: "병원 코디네이터와 통역사가 태블릿으로 당일 진료 일정을 확인하는 모습"
       },
       cases: {
@@ -327,7 +327,7 @@
         kicker: "SELECTED SCENARIOS", title: "이런 상황에 부릅니다", lead: "현장에서 자주 맡는 상황입니다.",
         case1: { title: "내용과 비용을 확정할 때", body: "접수 과정에서 시술 항목이 손님이 원한 것보다 많은 용량으로 잘못 적힌 것을, 결제 전에 찾아 바로잡은 일이 있습니다. 세 번 확인하는 이유입니다.", result: "핵심: 결제 전 재확인" },
         case2: { title: "상담이 길어지고 손님이 망설일 때", body: "손님이 충분히 이해하고 스스로 결정하도록 양쪽의 말을 정리해 드립니다.", result: "핵심: 이해한 뒤 결정" },
-        case3: { title: "끝난 뒤 추가 문의가 올 때", body: "현장을 아는 담당 통역사가 간단한 문의는 이어서 돕습니다.", result: "핵심: 책임통역" }
+        case3: { title: "끝난 뒤 추가 문의가 올 때", body: "현장을 아는 담당 통역사가 간단한 문의는 이어서 돕습니다.", result: "핵심: 책임 있는 통역" }
       },
       next: {
         title: "통역으로 온 손님을,<br>다음 손님으로.",
@@ -337,26 +337,26 @@
       faq: {
         kicker: "FAQ", title: "문의 전에<br>궁금할 수 있는 내용", lead: "원하는 답이 없다면 업종, 날짜와 장소를 먼저 보내 주세요.", action: "무료 사전 상담",
         q1: "어떤 현장에 부를 수 있나요?", a1: "병원·의원 상담과 동의서 설명, 뷰티샵 상담, 바이어 미팅과 전시회, VIP 수행까지 순차 통역으로 지원합니다.",
-        q2: "당일 또는 긴급 요청도 가능한가요?", a2: "시간, 장소와 진료과를 먼저 보내주시면 가능한 통역사를 우선 확인합니다. 실제 배정 여부는 당일 일정에 따라 달라질 수 있습니다.",
-        q3: "비용은 어떻게 정해지나요?", a3: "시간당 3만원부터이며 최소 3시간입니다. 시간, 장소, 난이도, 사전 자료 준비에 따라 견적을 안내하고 확인 후 진행합니다. 장기 계약은 별도로 협의합니다.",
+        q2: "당일 또는 긴급 요청도 가능한가요?", a2: "업종·요청 업무, 날짜와 시작 시각, 장소를 먼저 보내 주시면 가능한 통역사를 우선 확인합니다. 실제 배정 여부는 당일 일정에 따라 달라질 수 있습니다.",
+        q3: "비용은 어떻게 정해지나요?", a3: "업체 건별 호출은 시간당 3만원부터이며 기본 2시간입니다. 시간, 장소, 난이도, 사전 자료 준비에 따라 견적을 안내하고 확인 후 진행합니다. 장기 계약과 행사는 별도로 협의합니다.",
         q4: "중국어 직원을 뽑는 게 낫지 않나요?", a4: "중국 손님이 매일 온다면 채용이 맞습니다. 손님이 오는 날이 정해져 있거나 들쭉날쭉하다면 필요한 날만 부르는 편이 부담이 적습니다.",
-        q5: "번역 앱으로도 되던데요?", a5: "길 안내나 인사는 앱으로 충분합니다. 가격, 용량, 동의, 계약처럼 틀리면 손해가 생기는 내용은 양쪽이 같은 뜻으로 이해했는지 현장에서 확인할 사람이 필요합니다.",
+        q5: "번역 앱으로도 되던데요?", a5: "간단한 인사나 안내는 앱으로도 충분합니다. 비용·동의·계약 조건처럼 현장에서 다시 확인해야 하는 상황에서는, 양쪽이 같은 뜻으로 이해했는지 다시 묻고 대조할 사람이 필요합니다.",
         q6: "상담 내용은 어떻게 보호하나요?", a6: "통역사는 비밀유지 원칙을 준수하며 개인정보와 진료 내용은 서비스 배정과 현장 소통 목적으로만 사용합니다.",
         q7: "통역사가 의료 조언도 해주나요?", a7: "아니요. 통역사는 정확한 전달만 담당하며 의료 조언을 하거나 의료진·고객을 대신해 결정하지 않습니다. 치료와 비용은 고객과 의료진이 결정합니다.",
         q8: "문서 번역도 가능한가요?", a8: "진단서, 검사 결과, 동의서, 수술 후 안내 등의 중한 번역을 지원합니다. 문서 종류와 페이지 수를 먼저 보내주세요.",
         q9: "세금계산서 발행이 되나요?", a9: "발행 가능합니다.",
-        q10: "끝난 뒤 추가 문의가 생기면요?", a10: "간단한 추가 문의는 현장을 아는 담당 통역사가 이어서 돕습니다(책임통역)."
+        q10: "끝난 뒤 추가 문의가 생기면요?", a10: "간단한 추가 문의는 현장을 아는 담당 통역사가 이어서 돕습니다(책임 있는 통역)."
       },
       contact: {
         checklistHref: "assets/checklist-ko.pdf", checklist: "손님께 드리는 「진료 전 질문 체크리스트」(PDF)", ps: "추신. 중국 마케팅 상담도 함께 원하시면 문자에 적어 주세요.",
         kicker: "START A CONVERSATION", title: "의뢰 전, 무료 사전 상담을<br>신청해 보세요.", lead: "업종 / 날짜 / 장소를 문자로 보내 주시면 가능한 통역사와 비용을 먼저 확인해 드립니다. 답장 08:30~20:30.",
-        templateLabel: "아래 문의 양식을 바로 복사하세요", template: "업종：<br>날짜 / 시간：<br>장소：<br>손님 인원：<br>필요한 범위：", templateText: "업종：\n날짜 / 시간：\n장소：\n손님 인원：\n필요한 범위：",
-        copy: "복사", wechat: "위챗 QR 열기", email: "이메일 보내기", qrAlt: "제이스타 위챗 QR 코드", qrTitle: "위챗 QR 상담", qrBody: "추가 후 진료과, 시간과 장소를 보내주세요"
+        templateLabel: "아래 문의 양식을 바로 복사하세요", template: "업종·요청 업무：<br>날짜와 시작 시각(한국 기준)：<br>장소(지역)：<br>예상 소요 시간：<br>인원：", templateText: "업종·요청 업무：\n날짜와 시작 시각(한국 기준)：\n장소(지역)：\n예상 소요 시간：\n인원：",
+        copy: "복사", wechat: "위챗 QR 열기", email: "이메일 보내기", qrAlt: "제이스타 위챗 QR 코드", qrTitle: "위챗 QR 상담", qrBody: "추가 후 업종, 날짜와 장소를 보내 주세요"
       },
       footer: { summary: "서울 · 중국어(간체·번체) 통역사 호출" },
       mobile: { email: "이메일", wechat: "위챗 상담" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "위챗 QR로 추가", lead: "진료과, 날짜와 장소를 보내주시면 일정과 서비스 범위를 확인합니다.", tip: "의뢰 전 무료 사전 상담을 신청해 보세요.", download: "QR 이미지 저장" },
-      phone: { call: "전화 상담", sms: "문자 상담", note: "휴대폰에서 누르면 바로 연결됩니다.", smsBody: "[제이스타 통역 문의] 병원명/진료과, 날짜·시간, 장소를 적어 주세요." },
+      modal: { kicker: "WECHAT CONSULTATION", title: "위챗 QR로 추가", lead: "업종, 날짜와 장소를 보내 주시면 일정과 서비스 범위를 확인합니다.", tip: "의뢰 전 무료 사전 상담을 신청해 보세요.", download: "QR 이미지 저장" },
+      phone: { call: "전화 상담", sms: "문자 상담", note: "휴대폰에서 누르면 바로 연결됩니다.", smsBody: "[제이스타 통역 문의]\n업종·요청 업무：\n날짜와 시작 시각(한국 기준)：\n장소(지역)：\n예상 소요 시간：\n인원：" },
       toast: { copied: "문의 양식을 복사했습니다" }
     },
     en: {
@@ -370,11 +370,11 @@
       nav: { services: "Services", approach: "Our promise", rates: "Rates", faq: "FAQ", contact: "WeChat" },
       hero: {
         eyebrow: "Mandarin Medical Interpreter in Seoul · Clinics, Beauty, Business & VIP",
-        title: "In Korea, never lose out<br>because of language.",
-        lead: "Not catching it in the moment and regretting it back home should not happen.",
+        title: "Know what<br>you’re agreeing to.",
+        lead: "Our Mandarin–Korean interpreters ask follow-up questions and help you check the details before you pay or agree to terms.",
         step1: { label: "At consultation", text: "Treatment and cost, confirmed once" },
         step2: { label: "Before it starts", text: "Confirmed a second time" },
-        step3: { label: "Before you pay", text: "You pay exactly what was agreed" },
+        step3: { label: "Before you pay", text: "Items and amounts checked with you" },
         primary: "Free pre-consultation by email",
         instagram: "Message us on Instagram",
         note: "Ask for a free pre-consultation before you book. Replies 08:30–20:30 (Korea time).",
@@ -415,15 +415,15 @@
         title: "Three things<br>we hold to",
         lead: "Interpreting exists so that you understand first and then decide for yourself.",
         point1: { title: "Nothing invented", body: "We do not say what was not said. Explanations are conveyed as they are." },
-        point2: { title: "Triple check", body: "Treatment and cost are confirmed at consultation, before it starts and before you pay." },
-        point3: { title: "We stay responsible", body: "Simple follow-up questions are handled by the same interpreter who was there." },
+        point2: { title: "Triple check", body: "At consultation we note what you need; before it starts we recheck the scope and any extra conditions; before you pay we check the items and amounts with you." },
+        point3: { title: "Interpreting with accountability", body: "Simple follow-up questions are handled by the same interpreter who was there." },
         quote: "Words can be translated, but a medical decision must be truly understood.",
         flow: { patient: "Patient needs", interpreter: "Professional interpretation", clinic: "Medical guidance" }
       },
       interpreter: {
         title: "Who comes with you?",
         body: "After studying in Korea and settling here, our lead interpreter has worked on site since 2007 and is a practising medical interpreter. In 2015 that work included interpreting for a mayor during a Chinese delegation's visit to a Korean local government; today it moves between clinic consultation rooms and business meetings.",
-        body2: "A lead interpreter and three partner interpreters; up to five can be assigned on the same day. Languages: Korean and Chinese (Simplified and Traditional).",
+        body2: "One lead interpreter, two in-house interpreters and five interpreters on Jstar’s internal roster. We check who is available for the date and field before assigning anyone; up to eight can be placed at the same time, all interpreting consecutively. Interpreting is between Korean and Mandarin; for clients from Taiwan and Hong Kong, we choose wording they are familiar with.",
         imageAlt: "Interpreter explaining the appointment schedule to a visitor at the clinic reception"
       },
       process: {
@@ -438,7 +438,7 @@
         title: "Rates",
         r1: { name: "Standard", price: "From ₩30,000 per hour", note: "approx. HK$180 · NT$750 · CN¥150" },
         r2: { name: "Long-term or full itinerary", price: "By arrangement", note: "Multi-day schedules, VIP escort" },
-        note: "Converted amounts are fixed reference values; the Korean won price applies. Payment: cash (major currencies accepted), WeChat Pay and similar. Consecutive interpreting only."
+        note: "Rates cover interpreting only; clinic and shop charges are separate. Interpreting fees can be paid by WeChat Pay, Alipay, bank transfer or cash; tax invoices are available for business clients. The minimum hours and total are confirmed when we quote. Converted amounts are fixed reference values; the Korean won price applies. Consecutive interpreting only."
       },
       cases: {
         item1: { imageAlt: "Dermatologist explaining aftercare while the interpreter relays it beside the patient" },
@@ -447,13 +447,13 @@
         kicker: "SELECTED SCENARIOS", title: "Where we are often needed", lead: "The first is a real experience. The clinic and client are not named.",
         case1: { title: "Dermatology consultation", body: "The front desk had entered a larger dose than the client asked for. It was caught before payment and corrected, and the client paid only for what was wanted.", result: "Key: check once more before paying" },
         case2: { title: "Plastic surgery consultation and follow-up", body: "Before surgery and at follow-ups, risks and aftercare points are easy to miss. We convey risks, expectations, and aftercare accurately and reconfirm that you understand before the visit ends.", result: "Focus: no missing risk information" },
-        case3: { title: "After the visit", body: "Questions that come up back at your hotel are handled by the same interpreter.", result: "Key: we stay responsible" }
+        case3: { title: "After the visit", body: "Questions that come up back at your hotel are handled by the same interpreter.", result: "Key: interpreting with accountability" }
       },
       faq: {
-        kicker: "FAQ", title: "What you may want to know<br>before contacting us", lead: "If your question is not covered, send us the specialty, date, and location. We will review and reply.", action: "Contact us",
+        kicker: "FAQ", title: "What you may want to know<br>before contacting us", lead: "If your question is not covered, send us the service, date, and location. We will review and reply.", action: "Contact us",
         q1: "What stages can medical escort interpretation cover?", a1: "Support can include initial appointments, examination explanations, treatment or surgery consultations, pre-procedure communication, follow-ups, and aftercare guidance, depending on your needs.",
-        q2: "Can you arrange same-day or urgent support?", a2: "Send the time, location, and specialty first. We will prioritize checking available interpreters, although same-day arrangements depend on current availability.",
-        q3: "How is the fee worked out?", a3: "From ₩30,000 per hour, quoted by time, place, difficulty and preparation. Long-term or full-itinerary work is arranged separately. Nothing starts until you confirm.",
+        q2: "Can you arrange same-day or urgent support?", a2: "Send the service, date and start time, and location first. We will prioritize checking available interpreters, although same-day arrangements depend on current availability.",
+        q3: "How is the fee worked out?", a3: "From ₩30,000 per hour, quoted by time, place, difficulty and preparation; the minimum hours and total are confirmed when we quote. Long-term or full-itinerary work is arranged separately. Nothing starts until you confirm.",
         q4: "How do you protect medical information?", a4: "Interpreters follow strict confidentiality principles. Personal and medical information is used only for service coordination and on-site communication.",
         q5: "Isn't a translation app enough?", a5: "For directions and ordering food, yes. For treatment, dose, cost and consent, where a mistake costs you, someone needs to confirm on the spot that both sides mean the same thing.",
         q6: "Do you translate medical documents?", a6: "Yes. We translate medical certificates, test results, consent forms, and aftercare guides between Chinese and Korean. Send the document type and page count to confirm the scope.",
@@ -466,12 +466,12 @@
       contact: {
         checklistHref: "assets/checklist-en.pdf", checklist: "Free download: Before-Your-Visit Question Checklist (PDF)",
         kicker: "START A CONVERSATION", title: "Before you book,<br>ask for a free pre-consultation.", lead: "Send the service, date, place and number of people. We confirm who is available and the cost first. Replies 08:30–20:30 (Korea time).",
-        templateLabel: "Copy this inquiry template", template: "Service:<br>Date and time:<br>Place:<br>Number of people:<br>What you need:", templateText: "Service:\nDate and time:\nPlace:\nNumber of people:\nWhat you need:",
-        copy: "Copy", wechat: "Open WeChat QR", email: "Send email", qrAlt: "Jstar WeChat QR code", qrTitle: "Scan to contact us on WeChat", qrBody: "Send the specialty, time, and location after adding us"
+        templateLabel: "Copy this inquiry template", template: "Service:<br>Date and start time (Korea time):<br>Location:<br>Expected duration:<br>Number of people:", templateText: "Service:\nDate and start time (Korea time):\nLocation:\nExpected duration:\nNumber of people:",
+        copy: "Copy", wechat: "Open WeChat QR", email: "Send email", qrAlt: "Jstar WeChat QR code", qrTitle: "Scan to contact us on WeChat", qrBody: "Send the service, date, and location after adding us"
       },
       footer: { summary: "Seoul · Mandarin–Korean interpreting" },
       mobile: { email: "Email", wechat: "WeChat" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "Add us on WeChat", lead: "Send the specialty, date, and location, and we will confirm availability and the service scope.", tip: "Ask for a free pre-consultation before you book.", download: "Save QR code" },
+      modal: { kicker: "WECHAT CONSULTATION", title: "Add us on WeChat", lead: "Send the service, date, and location, and we will confirm availability and the service scope.", tip: "Ask for a free pre-consultation before you book.", download: "Save QR code" },
       toast: { copied: "Inquiry template copied" }
     }
   };
