@@ -10,6 +10,8 @@ image: assets/img/scene-dermatology.webp
 
 예방 방법은 단순합니다. **항목·용량·비용**을 세 번 확인하는 것입니다.
 
+![상담 때 항목·용량·비용을 먼저 확인합니다](assets/img/scene-dermatology.webp)
+
 ## 첫 번째 확인: 상담 때
 
 상담 단계에서는 결정보다 이해가 먼저입니다.
@@ -20,6 +22,8 @@ image: assets/img/scene-dermatology.webp
 - 총비용에 포함된 것과 포함되지 않은 것
 
 고객이 이해하지 못한 단어는 그 자리에서 풀어 설명해야 합니다. 고개를 끄덕이는 것과 이해한 것은 다릅니다.
+
+![서명 전에 동의서 내용을 항목별로 확인합니다](assets/img/guide/triple-check-2.webp)
 
 ## 두 번째 확인: 진행 전
 

@@ -3,7 +3,7 @@ title: 已預約韓國醫美，還能單獨請中文口譯陪同嗎？
 description: 醫院預約和口譯委託可以分開。先確認醫院是否允許外部陪同，再把日期、地點、預計時長傳給口譯方確認檔期。
 date: 2026-12-16
 category: 預約·日程
-image: assets/img/service-consultation.webp
+image: assets/img/guide/interpreter-only-booking-1.webp
 ---
 
 可以。醫院預約和口譯委託是兩件事：醫院那邊約好了，不代表只能用醫院安排的翻譯。您可以單獨請中文（普通話）陪同口譯，按預約時間到醫院會合。
@@ -21,6 +21,8 @@ image: assets/img/service-consultation.webp
 - 預約時間是到院時間，還是正式開始諮詢的時間
 
 如果醫院回覆不允許外部陪同，先不要急著取消預約。可以再問一句：等候區陪同、諮詢階段陪同是否可以。有些醫院診間不讓進，但諮詢和付款環節可以陪同，而項目和價格（價錢）的確認恰恰發生在這兩個環節。
+![諮詢時口譯員記錄要點，幫您追問沒聽懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
+
 
 ## 第二步：把這五項傳給口譯方
 
@@ -40,7 +42,6 @@ image: assets/img/service-consultation.webp
 > 人數：
 > 醫院是否已確認允許外部陪同：是 / 否 / 還沒問
 
-![諮詢時口譯員記錄要點，幫您追問沒聽懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
 
 ## 口譯員到場後做什麼
 

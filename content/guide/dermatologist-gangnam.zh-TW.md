@@ -15,6 +15,8 @@ image: assets/img/guide/derm-gangnam-1.webp
 ## 按洞分布
 
 신사동 67家、청담동 36家、역삼동 31家、논현동 19家、대치동 17家、삼성동 12家、도곡동 11家、개포동 4家、수서동 2家、세곡동 1家、일원동 1家
+![在診所諮詢室確認細節](assets/img/guide/derm-gangnam-2.webp)
+
 
 ## 名單
 
@@ -24,7 +26,6 @@ image: assets/img/guide/derm-gangnam-1.webp
 
 完整名單PDF（江南·瑞草·松坡325家）：[免費下載](/assets/seoul-dermatologist-list-2026-12-tw.pdf)
 
-![在診所諮詢室確認細節](assets/img/guide/derm-gangnam-2.webp)
 
 ## 出發前確認清單
 

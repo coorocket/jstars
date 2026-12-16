@@ -35,6 +35,11 @@ image: assets/img/guide/derm-songpa-1.webp
 | 더마인피부과의원 | 문정동 | 1 | 02-443-2900 |
 | 송파오라클피부과의원 | 문정동 | 1 | 02-431-6789 |
 | 연세희망피부과의원 | 문정동 | 1 | 02-406-0997 |
+
+![蠶室石村湖一帶](assets/img/guide/derm-songpa-2.webp)
+
+| 診所名稱（韓文） | 洞 | 專科醫師 | 電話 |
+|---|---|---|---|
 | 온오프피부과의원 | 문정동 | 2 | 02-6949-0004 |
 | 이길주피부과의원 | 문정동 | 1 | 02-430-6692 |
 | 김동건피부과의원 | 방이동 | 1 | 02-414-7557 |
@@ -74,7 +79,6 @@ image: assets/img/guide/derm-songpa-1.webp
 
 完整名單PDF（江南·瑞草·松坡325家）：[免費下載](/assets/seoul-dermatologist-list-2026-12-tw.pdf)
 
-![蠶室石村湖一帶](assets/img/guide/derm-songpa-2.webp)
 
 ## 出發前確認清單
 

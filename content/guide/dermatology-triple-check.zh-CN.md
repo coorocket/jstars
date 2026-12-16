@@ -10,6 +10,8 @@ image: assets/img/scene-dermatology.webp
 
 避免的方法不复杂：在三个时间点各确认一次。
 
+![咨询时先把项目、剂量、费用问清楚](assets/img/scene-dermatology.webp)
+
 ## 第一次确认：咨询时
 
 医生或咨询师给出方案后，先把下面几项问清楚再点头：
@@ -20,6 +22,8 @@ image: assets/img/scene-dermatology.webp
 - 总费用包含什么，不包含什么
 
 这一阶段的目标是**理解**，不是立刻决定。听不懂的词当场问，不要用点头代替理解。
+
+![签字前逐项核对同意书内容](assets/img/guide/triple-check-2.webp)
 
 ## 第二次确认：进行前
 

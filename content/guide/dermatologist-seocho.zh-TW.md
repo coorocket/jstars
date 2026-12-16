@@ -46,6 +46,11 @@ image: assets/img/guide/derm-seocho-1.webp
 | 미소가인피부과의원 | 방배동 | 2 | 02-586-5100 |
 | 미소연피부과의원 | 방배동 | 1 | 02-593-4187 |
 | 방배고운세상피부과의원 | 방배동 | 1 | 02-586-4378 |
+
+![瑞草區安靜的街道](assets/img/guide/derm-seocho-2.webp)
+
+| 診所名稱（韓文） | 洞 | 專科醫師 | 電話 |
+|---|---|---|---|
 | 새하얀피부과의원 | 방배동 | 1 | 02-583-2500 |
 | 송피부과의원 | 방배동 | 1 | 02-588-6686 |
 | 스카치피부과의원 | 방배동 | 1 | 010-7126-1929 |
@@ -100,7 +105,6 @@ image: assets/img/guide/derm-seocho-1.webp
 
 完整名單PDF（江南·瑞草·松坡325家）：[免費下載](/assets/seoul-dermatologist-list-2026-12-tw.pdf)
 
-![瑞草區安靜的街道](assets/img/guide/derm-seocho-2.webp)
 
 ## 出發前確認清單
 

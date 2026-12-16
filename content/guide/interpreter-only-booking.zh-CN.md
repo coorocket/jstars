@@ -3,7 +3,7 @@ title: 已约好韩国皮肤科，能单独请中文翻译陪同吗？
 description: 医院预约和口译委托可以分开。先确认医院是否允许外部陪同，再把日期、地点、预计时长发给口译方确认档期。
 date: 2026-12-16
 category: 预约·日程
-image: assets/img/service-consultation.webp
+image: assets/img/guide/interpreter-only-booking-1.webp
 ---
 
 可以。医院预约和口译委托是两件事：医院那边约好了，不代表只能用医院安排的翻译。您可以单独请中文陪同口译，按预约时间到医院汇合。
@@ -21,6 +21,8 @@ image: assets/img/service-consultation.webp
 - 预约时间是到院时间，还是正式开始咨询的时间
 
 如果医院回复不允许外部陪同，先不要急着取消预约。可以再问一句：等候区陪同、咨询阶段陪同是否可以。有些医院诊室不让进，但咨询和付款环节可以陪同，而项目和费用的确认恰恰发生在这两个环节。
+![咨询时口译员记录要点，帮您追问没听懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
+
 
 ## 第二步：把这五项发给口译方
 
@@ -40,7 +42,6 @@ image: assets/img/service-consultation.webp
 > 人数：
 > 医院是否已确认允许外部陪同：是 / 否 / 还没问
 
-![咨询时口译员记录要点，帮您追问没听懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
 
 ## 口译员到场后做什么
 
