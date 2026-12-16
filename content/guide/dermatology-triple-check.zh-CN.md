@@ -10,8 +10,6 @@ image: assets/img/scene-dermatology.webp
 
 避免的方法不复杂：在三个时间点各确认一次。
 
-![咨询时先把项目、剂量、费用问清楚](assets/img/scene-dermatology.webp)
-
 ## 第一次确认：咨询时
 
 医生或咨询师给出方案后，先把下面几项问清楚再点头：

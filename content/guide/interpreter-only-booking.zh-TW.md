@@ -10,8 +10,6 @@ image: assets/img/guide/interpreter-only-booking-1.webp
 
 但有一件事要先確認：**這家醫院是否允許外部陪同人員進入診間。** 每家醫院的規定不同，有的只允許患者本人進入，有的允許陪同。先確認這一點，再談口譯安排，順序不要反過來。
 
-![到院後先與口譯員會合，確認今天的流程](assets/img/guide/interpreter-only-booking-1.webp)
-
 ## 第一步：向醫院確認三件事
 
 預約確認時，順便問清楚下面三點，最好拿到文字回覆：

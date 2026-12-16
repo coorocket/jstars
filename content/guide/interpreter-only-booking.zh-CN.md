@@ -10,8 +10,6 @@ image: assets/img/guide/interpreter-only-booking-1.webp
 
 但有一件事要先确认：**这家医院是否允许外部陪同人员进入诊室。** 每家医院的规定不同，有的只允许患者本人进入，有的允许陪同。先确认这一点，再谈口译安排，顺序不要反过来。
 
-![到院后先与口译员汇合，确认今天的流程](assets/img/guide/interpreter-only-booking-1.webp)
-
 ## 第一步：向医院确认三件事
 
 预约确认时，顺便问清楚下面三点，最好拿到文字回复：

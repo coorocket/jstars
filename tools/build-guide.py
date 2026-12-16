@@ -71,6 +71,11 @@ def parse_post(path):
                 meta[k.strip()] = v.strip()
     m = re.match(r"(.+)\.([a-z]{2}(?:-[A-Z]{2})?)\.md$", path.name)
     meta["slug"], meta["lang"] = m.group(1), m.group(2)
+    # Hero image comes from metadata; drop the same image from the body
+    # so it never renders twice in a row.
+    if meta.get("image"):
+        body = re.sub(rf"^!\[[^\]]*\]\({re.escape(meta['image'])}\)\s*\n?", "",
+                      body, flags=re.M)
     meta["body"] = body.strip()
     chars = len(re.sub(r"\s", "", body))
     meta["read_min"] = max(1, round(chars / 500))

@@ -10,8 +10,6 @@ image: assets/img/scene-dermatology.webp
 
 예방 방법은 단순합니다. **항목·용량·비용**을 세 번 확인하는 것입니다.
 
-![상담 때 항목·용량·비용을 먼저 확인합니다](assets/img/scene-dermatology.webp)
-
 ## 첫 번째 확인: 상담 때
 
 상담 단계에서는 결정보다 이해가 먼저입니다.
