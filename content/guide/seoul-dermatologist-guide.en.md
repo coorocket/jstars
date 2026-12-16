@@ -29,7 +29,7 @@ According to public data as of December 2026, the clinics that reported having a
 
 ## Download the full list
 
-The full list of all 325 clinics (clinic name, dong, number of specialists, and phone number) has been compiled into a PDF that you can download and save for free: [Download the "List of Dermatology Specialist Clinics in Seoul" PDF](/assets/seoul-dermatologist-list-2026-12-zh.pdf)
+The full list of all 325 clinics (clinic name, dong, number of specialists, and phone number) has been compiled into a PDF that you can download and save for free: [Download the "List of Dermatology Specialist Clinics in Seoul" PDF](/assets/seoul-dermatologist-list-2026-12-en.pdf)
 
 For details on each district, see these three articles: [Gangnam-gu](/guide/dermatologist-gangnam/), [Seocho-gu](/guide/dermatologist-seocho/), and [Songpa-gu](/guide/dermatologist-songpa/).
 

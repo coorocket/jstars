@@ -101,7 +101,7 @@ There are 75 clinics in Seocho-gu that report having a specialist dermatologist,
 
 Clinics are grouped by dong and ordered by Korean name; the order does not represent a ranking or recommendation. This site has not received listing fees from any clinic and does not make bookings for any clinic. The numbers of specialist dermatologists and phone numbers are values reported in public data and may differ from the actual figures.
 
-Full list PDF (325 clinics in Gangnam, Seocho, and Songpa): [Free download](/assets/seoul-dermatologist-list-2026-12-zh.pdf)
+Full list PDF (325 clinics in Gangnam, Seocho, and Songpa): [Free download](/assets/seoul-dermatologist-list-2026-12-en.pdf)
 
 
 ## Checklist Before You Go

@@ -18,11 +18,11 @@ Gangnam-gu is the area with the highest density of dermatology clinics in Seoul,
 
 ## The list
 
-The full list of 201 clinics is long, so it has been compiled in a PDF (including phone numbers) that you can download for free: [Download the full list PDF](/assets/seoul-dermatologist-list-2026-12-zh.pdf)
+The full list of 201 clinics is long, so it has been compiled in a PDF (including phone numbers) that you can download for free: [Download the full list PDF](/assets/seoul-dermatologist-list-2026-12-en.pdf)
 
 The clinics are grouped by dong and ordered by their Korean names; this does not represent a ranking or recommendation. This site has not received listing fees from any clinic and does not make reservations at any clinic on your behalf. The number of specialists and phone numbers are the values reported in the public data and may differ from the actual situation.
 
-Full list PDF (325 clinics in Gangnam, Seocho, and Songpa): [Download for free](/assets/seoul-dermatologist-list-2026-12-zh.pdf)
+Full list PDF (325 clinics in Gangnam, Seocho, and Songpa): [Download for free](/assets/seoul-dermatologist-list-2026-12-en.pdf)
 
 
 ## Checklist to confirm before you go
