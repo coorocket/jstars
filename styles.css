@@ -1303,3 +1303,38 @@ html[lang="ko"] .hero .hero-title em { font-weight: 600; }
 
 .footer-biz { letter-spacing: .02em; text-transform: none; }
 .footer-meta a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- Guide hub (Blog) ---- */
+.guide-hero { padding: 88px 24px 40px; text-align: center; }
+.guide-hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 650; letter-spacing: -.02em; line-height: 1.15; margin-bottom: 16px; }
+.guide-lead { color: var(--muted); font-size: 18px; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+.guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding-bottom: 96px; }
+.guide-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.guide-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.guide-card-body { padding: 24px; }
+.guide-card h3 { font-size: 20px; font-weight: 650; letter-spacing: -.01em; line-height: 1.35; margin-bottom: 8px; }
+.guide-card p { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 0; }
+.guide-meta { color: var(--clay); font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+.guide-empty { color: var(--muted); text-align: center; grid-column: 1 / -1; }
+.guide-article { max-width: 760px; padding-top: 72px; padding-bottom: 40px; }
+.guide-article h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 650; letter-spacing: -.02em; line-height: 1.2; margin-bottom: 16px; }
+.guide-article .guide-lead { margin: 0 0 32px; }
+.guide-hero-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: var(--radius); margin-bottom: 40px; }
+.guide-body { font-size: 17px; line-height: 1.8; }
+.guide-body h2 { font-size: 26px; font-weight: 650; letter-spacing: -.01em; margin: 44px 0 12px; }
+.guide-body h3 { font-size: 20px; font-weight: 650; margin: 32px 0 10px; }
+.guide-body p { margin-bottom: 18px; }
+.guide-body ul { margin: 0 0 18px; padding-left: 22px; }
+.guide-body li { margin-bottom: 8px; }
+.guide-body blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--clay); color: var(--muted); }
+.guide-cta { background: var(--sand); border-radius: var(--radius); padding: 36px; margin: 48px 0; text-align: center; }
+.guide-cta h2 { font-size: 24px; font-weight: 650; margin: 0 0 20px; }
+.guide-cta-actions { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: center; }
+.guide-related h2 { font-size: 28px; font-weight: 650; margin-bottom: 24px; }
+.guide-home .guide-grid { padding-bottom: 0; }
+@media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) {
+  .guide-grid { grid-template-columns: 1fr; }
+  .guide-hero { padding-top: 56px; }
+  .guide-cta { padding: 28px 20px; }
+}
