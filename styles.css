@@ -1345,3 +1345,14 @@ html[lang="ko"] .hero .hero-title em { font-weight: 600; }
 .guide-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .guide-table th, .guide-table td { border: 1px solid var(--border, #ddd); padding: 8px 10px; text-align: left; white-space: nowrap; }
 .guide-table th { background: var(--surface, #f4f4f8); }
+
+/* ---- Korean hero title balance (2 lines like en/zh) ---- */
+html[lang="ko"] .hero .hero-title {
+  font-size: clamp(30px, 4.4vw, 54px);
+  line-height: 1.16;
+  letter-spacing: -.03em;
+  word-break: keep-all;
+}
+@media (max-width: 620px) {
+  html[lang="ko"] .hero .hero-title { font-size: clamp(23px, 6.9vw, 34px); }
+}
