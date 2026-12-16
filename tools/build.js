@@ -12,7 +12,7 @@ const vm = require("vm");
 
 // ---- Settings: change these in one place ----
 const CONFIG = {
-  ORIGIN: "https://coorocket.github.io/jstars", // new domain: change only this value
+  ORIGIN: "https://jstarkorea.com", // new domain: change only this value
   LASTMOD: "2026-11-23", // fixed string (date of the PR); never read the clock
   ASSET_VERSION: "20261215-1", // styles.css?v= / app.js?v=
   GA_ID: "", // empty: no gtag script is loaded
