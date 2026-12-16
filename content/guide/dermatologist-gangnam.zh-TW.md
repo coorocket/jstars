@@ -24,6 +24,8 @@ image: assets/img/guide/derm-gangnam-1.webp
 
 完整名單PDF（江南·瑞草·松坡325家）：[免費下載](/assets/seoul-dermatologist-list-2026-12-tw.pdf)
 
+![在診所諮詢室確認細節](assets/img/guide/derm-gangnam-2.webp)
+
 ## 出發前確認清單
 
 - 電話確認專科醫師是否親自診療、是否需要預約
