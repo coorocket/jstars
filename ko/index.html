@@ -460,6 +460,7 @@
             <a class="button button--outline-light" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="contact_cta"><span data-i18n="contact.email">이메일 보내기</span></a>
           </div>
           <p class="contact-note contact-note--light" data-i18n="phone.note">휴대폰에서 누르면 바로 연결됩니다.</p>
+          <button class="button button--outline-light" type="button" data-open-whatsapp data-track="contact_cta" data-channel="whatsapp"><span>WhatsApp 상담</span><span aria-hidden="true">↗</span></button>
           <a class="contact-email" href="mailto:cmdlabkr@gmail.com" data-track="contact_cta">cmdlabkr@gmail.com</a>
           <a class="contact-checklist" href="../assets/checklist-ko.pdf" download data-i18n-href="contact.checklistHref" data-track="checklist_download"><span data-i18n="contact.checklist">손님께 드리는 「진료 전 질문 체크리스트」(PDF)</span><span aria-hidden="true">↓</span></a>
           <p class="contact-ps" data-i18n="contact.ps">추신. 중국 마케팅 상담도 함께 원하시면 문자에 적어 주세요.</p>
@@ -476,7 +477,7 @@
     <div class="container footer-grid">
       <div><a class="brand brand--footer" href="#hero"><span class="brand-mark" aria-hidden="true"><span>J</span></span><span class="brand-copy"><strong data-i18n="brand.name">제이스타</strong><small data-i18n="brand.tagline">중국어 통역</small></span></a><p data-i18n="footer.summary">서울 · 중국어(간체·번체) 통역사 호출</p></div>
       <div class="footer-links"><a href="#services" data-i18n="nav.services">업종별 통역</a><a href="#process" data-i18n="nav.process">부르는 법</a><a href="#rates" data-i18n="nav.rates">요금</a><a href="#interpreter" data-i18n="nav.interpreter">통역사</a><a href="#faq" data-i18n="nav.faq">FAQ</a></div>
-      <div class="footer-meta"><span>SEOUL · KOREA</span><span>© <span id="year"></span> <span data-i18n="brand.name">제이스타</span></span></div>
+      <div class="footer-meta"><span class="footer-biz">상호 제이스타스튜디오 · 사업자등록번호 345-18-02473</span><span><a href="../privacy/">개인정보처리방침</a></span><span>SEOUL · KOREA</span><span>© <span id="year"></span> <span data-i18n="brand.name">제이스타</span></span></div>
     </div>
   </footer>
 
@@ -490,6 +491,15 @@
       <div class="modal-qr"><img src="../assets/wechat-qr-640.png" alt="제이스타 위챗 QR 코드" data-i18n-alt="contact.qrAlt" width="640" height="640" loading="lazy" decoding="async" /></div>
       <div class="modal-tip"><span class="signal" aria-hidden="true"></span><span data-i18n="modal.tip">의뢰 전 무료 사전 상담을 신청해 보세요.</span></div>
       <a class="button button--dark" href="../assets/jstarstudio-wechat-qr.png" download="jstarstudio-wechat-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.download">QR 이미지 저장</span></a>
+    </div>
+  </div>
+
+  <div class="modal" id="whatsappModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-whatsapp></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="whatsapp-title" tabindex="-1">
+      <button class="modal-close" type="button" data-close-whatsapp aria-label="Close"><span></span><span></span></button>
+      <p class="section-kicker">WHATSAPP CONSULTATION</p><h2 id="whatsapp-title">WhatsApp QR로 추가</h2><p>업종, 날짜와 장소를 보내 주시면 일정과 서비스 범위를 확인합니다.</p>
+      <div class="modal-qr"><img src="../assets/whatsapp-qr.png" alt="Jstar WhatsApp QR" width="640" height="640" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 

@@ -1300,3 +1300,6 @@ html[lang="ko"] .hero .hero-title em { font-weight: 600; }
   .hero .hero-title { font-size: clamp(32px, 9vw, 40px); }
   .hero-lead { font-size: 17px; margin-bottom: 32px; }
 }
+
+.footer-biz { letter-spacing: .02em; text-transform: none; }
+.footer-meta a { text-decoration: underline; text-underline-offset: 3px; }

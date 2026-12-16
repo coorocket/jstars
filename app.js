@@ -582,6 +582,20 @@
   primaryNav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
   document.querySelectorAll("[data-open-wechat]").forEach((button) => button.addEventListener("click", () => openModal(button)));
   document.querySelectorAll("[data-close-wechat]").forEach((button) => button.addEventListener("click", closeModal));
+  const waModal = document.getElementById("whatsappModal");
+  document.querySelectorAll("[data-open-whatsapp]").forEach((button) => button.addEventListener("click", () => {
+    if (!waModal) return;
+    lastFocusedElement = button;
+    closeMenu();
+    waModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("is-locked");
+    window.setTimeout(() => waModal.querySelector(".modal-close")?.focus(), 30);
+  }));
+  document.querySelectorAll("[data-close-whatsapp]").forEach((button) => button.addEventListener("click", () => {
+    waModal?.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("is-locked");
+    if (lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus();
+  }));
   document.getElementById("copyTemplate")?.addEventListener("click", copyInquiryTemplate);
 
   // Korean page: tel:/sms: links are built on click so the number is never present in the page source.
