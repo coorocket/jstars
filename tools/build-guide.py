@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "guide"
 SITE = "https://jstarkorea.com"
-CSS_V = "20261216-guide"
+CSS_V = "20261216-guide2"
 
 LANGS = {
     "zh-CN": dict(prefix="", home="index.html", checklist="assets/checklist-zh.pdf",
@@ -84,7 +84,7 @@ def inline(s):
     return s
 
 
-def md_to_blocks(md):
+def md_to_blocks(md, depth=0):
     blocks, para, lst = [], [], None
 
     def flush():
@@ -102,6 +102,18 @@ def md_to_blocks(md):
             flush(); blocks.append(f"<h2>{inline(line[3:])}</h2>")
         elif line.startswith("### "):
             flush(); blocks.append(f"<h3>{inline(line[4:])}</h3>")
+        elif line.startswith("!["):
+            m = re.match(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip())
+            if m:
+                flush()
+                alt, src = m.group(1), m.group(2)
+                if not src.startswith(("http://", "https://", "/")):
+                    src = rel(depth) + src
+                caption = f"<figcaption>{html.escape(alt)}</figcaption>" if alt else ""
+                blocks.append(f'<figure class="guide-figure"><img src="{html.escape(src)}" '
+                              f'alt="{html.escape(alt)}" loading="lazy" decoding="async" />{caption}</figure>')
+            else:
+                para.append(line.strip())
         elif line.startswith("- "):
             if para: flush()
             lst = (lst or []) + [line[2:]]
@@ -292,7 +304,7 @@ def main():
 
         for post in by_lang[lang]:
             adepth = depth + 1
-            blocks = md_to_blocks(post["body"])
+            blocks = md_to_blocks(post["body"], adepth)
             mid = max(1, len(blocks) // 2)
             blocks.insert(mid, cta_box(lang, adepth, "guide_mid_cta"))
             body_html = "\n      ".join(blocks)

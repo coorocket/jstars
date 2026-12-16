@@ -10,6 +10,8 @@ image: assets/img/service-consultation.webp
 
 但有一件事要先确认：**这家医院是否允许外部陪同人员进入诊室。** 每家医院的规定不同，有的只允许患者本人进入，有的允许陪同。先确认这一点，再谈口译安排，顺序不要反过来。
 
+![到院后先与口译员汇合，确认今天的流程](assets/img/guide/interpreter-only-booking-1.webp)
+
 ## 第一步：向医院确认三件事
 
 预约确认时，顺便问清楚下面三点，最好拿到文字回复：
@@ -38,6 +40,8 @@ image: assets/img/service-consultation.webp
 > 人数：
 > 医院是否已确认允许外部陪同：是 / 否 / 还没问
 
+![咨询时口译员记录要点，帮您追问没听懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
+
 ## 口译员到场后做什么
 
 陪同口译的角色是准确传达，不替医生做医疗判断，也不替您做决定。具体来说：
@@ -47,6 +51,8 @@ image: assets/img/service-consultation.webp
 - 付款前陪您逐项看明细，有对不上的当场提出
 
 医院预约由您自己完成，我们不代约医院，也不推荐医院。您选好医院、约好时间之后，口译这一段交给我们。
+
+![付款前逐项核对明细，有对不上的当场提出](assets/img/guide/interpreter-only-booking-3.webp)
 
 ## 什么时候联系比较合适
 

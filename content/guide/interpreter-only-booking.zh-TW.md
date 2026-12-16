@@ -10,6 +10,8 @@ image: assets/img/service-consultation.webp
 
 但有一件事要先確認：**這家醫院是否允許外部陪同人員進入診間。** 每家醫院的規定不同，有的只允許患者本人進入，有的允許陪同。先確認這一點，再談口譯安排，順序不要反過來。
 
+![到院後先與口譯員會合，確認今天的流程](assets/img/guide/interpreter-only-booking-1.webp)
+
 ## 第一步：向醫院確認三件事
 
 預約確認時，順便問清楚下面三點，最好拿到文字回覆：
@@ -38,6 +40,8 @@ image: assets/img/service-consultation.webp
 > 人數：
 > 醫院是否已確認允許外部陪同：是 / 否 / 還沒問
 
+![諮詢時口譯員記錄要點，幫您追問沒聽懂的地方](assets/img/guide/interpreter-only-booking-2.webp)
+
 ## 口譯員到場後做什麼
 
 陪同口譯的角色是準確傳達，不替醫生做醫療判斷，也不替您做決定。具體來說：
@@ -47,6 +51,8 @@ image: assets/img/service-consultation.webp
 - 付款前陪您逐項看明細，有對不上的當場提出
 
 醫院預約由您自己完成，我們不代約醫院，也不推薦醫院。您選好醫院、約好時間之後，口譯這一段交給我們。
+
+![付款前逐項核對明細，有對不上的當場提出](assets/img/guide/interpreter-only-booking-3.webp)
 
 ## 什麼時候聯絡比較合適
 
