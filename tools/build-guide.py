@@ -230,7 +230,7 @@ def page(lang, depth, title, desc, canonical, hreflangs, main_html, og_image, ex
     c = LANGS[lang]
     r = rel(depth)
     font = f'<link rel="stylesheet" href="{c["font"]}" />' if c["font"] else ""
-    alt = "\n  ".join(f'<link rel="alternate" hreflang="{k}" href="{v}" />' for k, v in hreflangs.items())
+    alt = "\n  ".join(f'<link rel="alternate" hreflang="{k}" href="{v}" />' for k, v in hreflangs.items() if k in LANGS)
     return f"""<!doctype html>
 <html lang="{lang}" data-base="{r}{c['prefix']}">
 <head>
