@@ -16,7 +16,7 @@
 - Interpreters do not give medical or legal advice and do not decide for the client. Jstar does not guarantee treatment outcomes, business results or the final amount charged
 
 ## Pages
-- [简体中文](https://coorocket.github.io/jstars/): 面向来韩国的个人客人。医美·皮肤科·个人色彩·商务·VIP 陪同翻译
-- [繁體中文](https://coorocket.github.io/jstars/zh-tw/): 給來韓國的個人客人。醫美·皮膚科·個人色彩·商務·VIP 隨行口譯
-- [한국어](https://coorocket.github.io/jstars/ko/): 중국 손님을 받는 병원·뷰티샵·기업이 통역사를 부르는 안내
-- [English](https://coorocket.github.io/jstars/en/): For visitors to Korea who need a Mandarin–Korean interpreter
+- [简体中文](https://jstarkorea.com/): 面向来韩国的个人客人。医美·皮肤科·个人色彩·商务·VIP 陪同翻译
+- [繁體中文](https://jstarkorea.com/zh-tw/): 給來韓國的個人客人。醫美·皮膚科·個人色彩·商務·VIP 隨行口譯
+- [한국어](https://jstarkorea.com/ko/): 중국 손님을 받는 병원·뷰티샵·기업이 통역사를 부르는 안내
+- [English](https://jstarkorea.com/en/): For visitors to Korea who need a Mandarin–Korean interpreter
