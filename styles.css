@@ -1260,3 +1260,43 @@ html[lang="ko"] #contact-title { font-size: clamp(26px, 4.2vw, 54px); }
 @media (max-width: 820px) {
   .mobile-action-bar button.is-plain { color: var(--ink); background: transparent; }
 }
+
+/* ---- Hero v3: breathing room (Apple-style hierarchy) ---- */
+.hero { padding-top: 104px; }
+.hero-grid { gap: 56px; }
+.eyebrow { margin-bottom: 24px; font-size: 14px; font-weight: 600; letter-spacing: .08em; }
+.hero .hero-title,
+html[lang="ko"] .hero .hero-title,
+html:is([lang="zh-CN"], [lang="zh-TW"]) .hero .hero-title {
+  margin-bottom: 28px;
+  font-size: clamp(38px, 4.6vw, 56px);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -.015em;
+}
+.hero .hero-title em,
+html[lang="ko"] .hero .hero-title em { font-weight: 600; }
+.hero-lead {
+  max-width: 30em;
+  margin-bottom: 40px;
+  color: var(--muted);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+.hero-steps { margin-bottom: 44px; }
+.hero-steps b { font-weight: 600; }
+.hero-steps span { color: var(--muted); font-weight: 400; }
+.hero-actions .button { min-height: 52px; padding-inline: 28px; }
+.hero-reassurance { margin-top: 32px; font-weight: 500; }
+.hero-image-frame { box-shadow: 0 24px 60px rgba(0, 0, 0, .10); }
+@media (max-width: 820px) {
+  .hero { padding-top: 64px; }
+  .hero-grid { gap: 48px; }
+}
+@media (max-width: 620px) {
+  .hero { padding-top: 48px; }
+  .hero .hero-title { font-size: clamp(32px, 9vw, 40px); }
+  .hero-lead { font-size: 17px; margin-bottom: 32px; }
+}
