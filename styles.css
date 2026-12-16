@@ -1341,3 +1341,7 @@ html[lang="ko"] .hero .hero-title em { font-weight: 600; }
 .guide-figure { margin: 32px 0; }
 .guide-figure img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: var(--radius); }
 .guide-figure figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.6; text-align: center; }
+.guide-table-wrap { overflow-x: auto; margin: 24px 0; }
+.guide-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.guide-table th, .guide-table td { border: 1px solid var(--border, #ddd); padding: 8px 10px; text-align: left; white-space: nowrap; }
+.guide-table th { background: var(--surface, #f4f4f8); }

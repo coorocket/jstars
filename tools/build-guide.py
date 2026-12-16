@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "guide"
 SITE = "https://jstarkorea.com"
-CSS_V = "20261216-guide2"
+CSS_V = "20261216-guide3"
 
 LANGS = {
     "zh-CN": dict(prefix="", home="index.html", checklist="assets/checklist-zh.pdf",
@@ -85,10 +85,18 @@ def inline(s):
 
 
 def md_to_blocks(md, depth=0):
-    blocks, para, lst = [], [], None
+    blocks, para, lst, tbl = [], [], None, None
 
     def flush():
-        nonlocal para, lst
+        nonlocal para, lst, tbl
+        if tbl:
+            rows=[r for r in tbl if not re.match(r'^[|:\- ]+$', r)]
+            if rows:
+                cells=[[c.strip() for c in r.strip().strip('|').split('|')] for r in rows]
+                head=''.join(f'<th>{inline(c)}</th>' for c in cells[0])
+                body=''.join('<tr>'+''.join(f'<td>{inline(c)}</td>' for c in r)+'</tr>' for r in cells[1:])
+                blocks.append(f'<div class="guide-table-wrap"><table class="guide-table"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+            tbl=None
         if para:
             blocks.append("<p>" + inline(" ".join(para)) + "</p>")
             para = []
@@ -98,7 +106,10 @@ def md_to_blocks(md, depth=0):
 
     for line in md.splitlines():
         line = line.rstrip()
-        if line.startswith("## "):
+        if line.strip().startswith("|"):
+            if para or lst: flush()
+            tbl=(tbl or [])+[line.strip()]
+        elif line.startswith("## "):
             flush(); blocks.append(f"<h2>{inline(line[3:])}</h2>")
         elif line.startswith("### "):
             flush(); blocks.append(f"<h3>{inline(line[4:])}</h3>")
