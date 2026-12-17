@@ -1482,19 +1482,17 @@ html[lang="en"] .hero--overlay .hero-title { font-size: clamp(32px, 4.4vw, 54px)
   .hero--overlay .hero-lead { max-width: 580px; font-size: 15.5px; line-height: 1.75; }
 }
 
-/* ---- Hero v4.2: PC order per screenshot boxes (2026-12-17) ----
-   headline line 1 -> eyebrow pill -> headline line 2 -> lead.
-   Mobile keeps eyebrow -> headline -> lead. */
-.hero--overlay .hero-title.hero-title--line1 { margin-bottom: 0; }
-@media (min-width: 851px) {
-  .hero--overlay .hero-copy { display: flex; flex-direction: column; align-items: flex-start; }
-  .hero--overlay .hero-title--line1 { order: 1; }
-  .hero--overlay .eyebrow { order: 2; margin: 14px 0; }
-  .hero--overlay .hero-title--line2 { order: 3; }
-  .hero--overlay .hero-lead { order: 4; }
-}
+/* ---- Hero v4.3: eyebrow -> headline 2 lines -> lead (2026-12-17) ----
+   Natural DOM order on every viewport; eyebrow text gets a soft
+   5-o'clock (down-right) shadow. PC lead is laid out in 3 lines. */
+.hero--overlay .eyebrow { text-shadow: 2px 3px 5px rgba(0,0,0,.55); }
+.hero--overlay .hero-title.hero-title--line1 { margin-bottom: 2px; }
 @media (min-width: 851px) {
   .hero-card { min-height: 740px; }
+  .hero--overlay .hero-copy { max-width: 840px; }
+  .hero--overlay .eyebrow { margin-bottom: 18px; }
+  .hero--overlay .hero-title--line2 { margin-bottom: 16px; }
+  .hero--overlay .hero-lead { max-width: 780px; font-size: 15px; line-height: 1.7; }
   html[lang="en"] .hero--overlay .hero-title { font-size: clamp(28px, 2.9vw, 36px); }
 }
 
