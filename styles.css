@@ -1497,3 +1497,12 @@ html[lang="en"] .hero--overlay .hero-title { font-size: clamp(32px, 4.4vw, 54px)
   .hero-card { min-height: 740px; }
   html[lang="en"] .hero--overlay .hero-title { font-size: clamp(28px, 2.9vw, 36px); }
 }
+
+/* Contact buttons balance: equal 2x2 grid */
+.contact-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.contact-actions .button { width: 100%; min-height: 56px; padding: 12px 16px; gap: 8px; text-align: center; }
+.contact-actions .contact-email-btn { font-size: 14px; letter-spacing: .01em; word-break: break-all; }
+@media (max-width: 560px) {
+  .contact-actions { grid-template-columns: 1fr; }
+  .contact-actions .button { min-height: 54px; }
+}
