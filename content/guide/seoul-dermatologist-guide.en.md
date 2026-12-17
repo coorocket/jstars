@@ -1,6 +1,6 @@
 ---
-title: How to Identify Dermatology Specialist Clinics in Seoul? A List of 325 in Gangnam, Seocho, and Songpa
-description: In Korea, a dermatology specialist is not the same as a clinic that simply puts dermatology on its sign. How to tell the difference, how the clinics are distributed across the three districts, and a downloadable PDF of the full list.
+title: Seoul Dermatology Specialists: 325 Clinics Listed
+description: A dermatology sign does not always mean a specialist. How to tell, district distribution, and a downloadable PDF list of 325 clinics.
 date: 2026-12-16
 category: Dermatology Information
 image: assets/img/guide/derm-guide-1.webp

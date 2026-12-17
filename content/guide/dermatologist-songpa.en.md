@@ -1,6 +1,6 @@
 ---
-title: List of Dermatology Clinics with Specialist Dermatologists in Songpa-gu, Seoul (49 Clinics)
-description: 49 clinics in Songpa-gu that report having a specialist dermatologist, organized by dong. Based on public data from Korea's Health Insurance Review and Assessment Service; please confirm with the clinic before you go.
+title: Dermatology Specialist Clinics in Songpa-gu (49)
+description: 49 Songpa-gu clinics reporting a dermatology specialist, by dong. Based on HIRA public data — confirm with the clinic before you go.
 date: 2026-12-16
 category: Dermatology Information
 image: assets/img/guide/derm-songpa-1.webp

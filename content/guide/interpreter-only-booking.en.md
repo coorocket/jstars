@@ -1,6 +1,6 @@
 ---
-title: Already Booked a Korean Dermatology Clinic — Can You Book a Chinese Interpreter Separately?
-description: Clinic booking and interpreter booking can be handled separately. First confirm whether the clinic allows an outside companion, then send the date, location, and estimated duration to check interpreter availability.
+title: Booked a Korean Clinic? Book an Interpreter Separately
+description: Clinic and interpreter bookings can be separate. First check the clinic allows an outside companion, then confirm interpreter availability.
 date: 2026-12-16
 category: Booking · Scheduling
 image: assets/img/guide/interpreter-only-booking-1.webp

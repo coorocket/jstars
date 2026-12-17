@@ -1,6 +1,6 @@
 ---
-title: List of Dermatology Clinics with Specialist Dermatologists in Seocho-gu, Seoul (75 Clinics)
-description: 75 clinics in Seocho-gu that report having a specialist dermatologist, organized by dong. Based on public data from Korea's Health Insurance Review and Assessment Service; please confirm with the clinic before you go.
+title: Dermatology Specialist Clinics in Seocho-gu (75)
+description: 75 Seocho-gu clinics reporting a dermatology specialist, by dong. Based on HIRA public data — confirm with the clinic before you go.
 date: 2026-12-16
 category: Dermatology Information
 image: assets/img/guide/derm-seocho-1.webp

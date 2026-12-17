@@ -1,6 +1,6 @@
 ---
-title: List of Dermatology Specialist Clinics in Gangnam-gu, Seoul (201 Clinics)
-description: 201 clinics in Gangnam-gu that report having a dermatology specialist, organized by dong. Based on public data from Korea's Health Insurance Review and Assessment Service; please confirm with the clinic before you go.
+title: Dermatology Specialist Clinics in Gangnam-gu (201)
+description: 201 Gangnam-gu clinics reporting a dermatology specialist, by dong. Based on HIRA public data — confirm with the clinic before you go.
 date: 2026-12-16
 category: Dermatology Information
 image: assets/img/guide/derm-gangnam-1.webp

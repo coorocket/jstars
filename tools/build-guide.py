@@ -230,7 +230,7 @@ def page(lang, depth, title, desc, canonical, hreflangs, main_html, og_image, ex
     c = LANGS[lang]
     r = rel(depth)
     font = f'<link rel="stylesheet" href="{c["font"]}" />' if c["font"] else ""
-    alt = "\n  ".join(f'<link rel="alternate" hreflang="{k}" href="{v}" />' for k, v in hreflangs.items() if k in LANGS)
+    alt = "\n  ".join(f'<link rel="alternate" hreflang="{k}" href="{v}" />' for k, v in hreflangs.items() if k in LANGS or k == "x-default")
     return f"""<!doctype html>
 <html lang="{lang}" data-base="{r}{c['prefix']}">
 <head>
@@ -271,7 +271,7 @@ def card(post, depth):
     img = post.get("image", c["og"])
     return f"""<article class="guide-card">
           <a href="{r}{c['prefix']}guide/{post['slug']}/">
-            <img src="{r}{img}" alt="" loading="lazy" decoding="async" />
+            <img src="{r}{img}" alt="{html.escape(post['title'])}" loading="lazy" decoding="async" />
             <div class="guide-card-body">
               <p class="guide-meta">{html.escape(post.get('category',''))} · {post.get('date','')} · {post['read_min']}{c['read_min']}</p>
               <h3>{html.escape(post['title'])}</h3>
@@ -335,10 +335,12 @@ def main():
     </section>"""
             hreflangs = {l: f"{SITE}/{LANGS[l]['prefix']}guide/{post['slug']}/"
                          for l in LANGS if any(p["slug"] == post["slug"] for p in by_lang[l])}
+            hreflangs["x-default"] = hreflangs.get("en", next(iter(hreflangs.values())))
             hreflangs["_slug"] = post["slug"]
             ld = {"@context": "https://schema.org", "@type": "Article",
                   "headline": post["title"], "description": post.get("description", ""),
-                  "datePublished": post.get("date", ""), "inLanguage": lang,
+                  "datePublished": post.get("date", ""), "dateModified": post.get("date", ""),
+                  "image": f"{SITE}/{post.get('image', c['og'])}", "inLanguage": lang,
                   "author": {"@type": "Organization", "name": "Jstar"},
                   "publisher": {"@type": "Organization", "name": "제이스타스튜디오"},
                   "mainEntityOfPage": f"{SITE}/{c['prefix']}guide/{post['slug']}/"}
@@ -347,7 +349,7 @@ def main():
       <p class="guide-meta">{html.escape(post.get('category',''))} · {post.get('date','')} · {post['read_min']}{c['read_min']}</p>
       <h1>{html.escape(post['title'])}</h1>
       <p class="guide-lead">{html.escape(post.get('description',''))}</p>
-      <img class="guide-hero-img" src="{rel(adepth)}{img}" alt="" />
+      <img class="guide-hero-img" src="{rel(adepth)}{img}" alt="{html.escape(post['title'])}" />
       <div class="guide-body">
       {body_html}
       </div>
@@ -393,10 +395,23 @@ def main():
     s = sp.read_text(encoding="utf-8")
     entries = []
     for lang, c in LANGS.items():
-        entries.append(f"  <url><loc>{SITE}/{c['prefix']}guide/</loc></url>")
+        list_mod = max((p.get("date", "") for p in by_lang[lang]), default="")
+        list_alts = "".join(
+            f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}/{LANGS[l]["prefix"]}guide/" />'
+            for l in LANGS)
+        list_alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/en/guide/" />'
+        entries.append(f"  <url><loc>{SITE}/{c['prefix']}guide/</loc>"
+                       f"<lastmod>{list_mod}</lastmod>{list_alts}</url>")
         for p in by_lang[lang]:
+            slug_langs = [l for l in LANGS if any(q["slug"] == p["slug"] for q in by_lang[l])]
+            alts = "".join(
+                f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}/{LANGS[l]["prefix"]}guide/{p["slug"]}/" />'
+                for l in slug_langs)
+            xd = "en" if "en" in slug_langs else slug_langs[0]
+            alts += (f'<xhtml:link rel="alternate" hreflang="x-default" '
+                     f'href="{SITE}/{LANGS[xd]["prefix"]}guide/{p["slug"]}/" />')
             entries.append(f"  <url><loc>{SITE}/{c['prefix']}guide/{p['slug']}/</loc>"
-                           f"<lastmod>{p.get('date','')}</lastmod></url>")
+                           f"<lastmod>{p.get('date','')}</lastmod>{alts}</url>")
     block = "<!-- guide:start -->\n" + "\n".join(entries) + "\n  <!-- guide:end -->"
     if "<!-- guide:start -->" in s:
         s = re.sub(r"<!-- guide:start -->.*?<!-- guide:end -->", block, s, flags=re.S)

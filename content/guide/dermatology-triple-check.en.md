@@ -1,6 +1,6 @@
 ---
-title: Before Visiting a Dermatology Clinic in Korea, Confirm These Three Things
-description: Treatment, dosage, and cost — confirm each once during the consultation, once before treatment, and once before payment. How to check the consent form item by item before signing.
+title: Before a Korean Dermatology Visit: Confirm 3 Things
+description: Treatment, dosage and cost — confirm each at consultation, before treatment and before payment. How to check the consent form before signing.
 date: 2026-12-16
 category: Dermatology Preparation
 image: assets/img/scene-dermatology.webp

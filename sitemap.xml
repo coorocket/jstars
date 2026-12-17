@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://jstarkorea.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://jstarkorea.com/zh-tw/" />
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://jstarkorea.com/zh-tw/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://jstarkorea.com/zh-tw/" />
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://jstarkorea.com/ko/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://jstarkorea.com/zh-tw/" />
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://jstarkorea.com/en/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="zh-HK" href="https://jstarkorea.com/zh-tw/" />
@@ -58,28 +58,28 @@
   </url>
   <url><loc>https://jstarkorea.com/privacy/</loc></url>
 <!-- guide:start -->
-  <url><loc>https://jstarkorea.com/guide/</loc></url>
-  <url><loc>https://jstarkorea.com/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/</loc></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/zh-tw/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/ko/guide/</loc></url>
-  <url><loc>https://jstarkorea.com/ko/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/</loc></url>
-  <url><loc>https://jstarkorea.com/en/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://jstarkorea.com/en/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://jstarkorea.com/guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/" /></url>
+  <url><loc>https://jstarkorea.com/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /></url>
+  <url><loc>https://jstarkorea.com/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /></url>
+  <url><loc>https://jstarkorea.com/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /></url>
+  <url><loc>https://jstarkorea.com/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /></url>
+  <url><loc>https://jstarkorea.com/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /></url>
+  <url><loc>https://jstarkorea.com/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /></url>
+  <url><loc>https://jstarkorea.com/zh-tw/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /></url>
+  <url><loc>https://jstarkorea.com/ko/guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/" /></url>
+  <url><loc>https://jstarkorea.com/ko/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/dermatologist-gangnam/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-gangnam/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/dermatologist-seocho/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-seocho/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/dermatologist-songpa/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatologist-songpa/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/dermatology-triple-check/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="ko" href="https://jstarkorea.com/ko/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/dermatology-triple-check/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/interpreter-only-booking/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/interpreter-only-booking/" /></url>
+  <url><loc>https://jstarkorea.com/en/guide/seoul-dermatologist-guide/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="zh-CN" href="https://jstarkorea.com/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="zh-TW" href="https://jstarkorea.com/zh-tw/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="en" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://jstarkorea.com/en/guide/seoul-dermatologist-guide/" /></url>
   <!-- guide:end -->
 </urlset>
