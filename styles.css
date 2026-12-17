@@ -1462,3 +1462,22 @@ html[lang="en"] .hero--overlay .hero-title { font-size: clamp(32px, 4.4vw, 54px)
   .hero-panel .hero-actions .button { flex: 1; }
   .hero--overlay .trust-row { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---- Hero v4.1: PC text below faces (2026-12-17) ---- */
+@media (min-width: 851px) {
+  .hero-card { min-height: 700px; }
+  .hero-card__bg { object-position: 50% 22%; }
+  .hero-card::after {
+    background: linear-gradient(180deg, rgba(18,28,23,0) 42%, rgba(18,28,23,.38) 62%, rgba(15,24,20,.9) 100%);
+  }
+  .hero-badge { max-width: 240px; padding: 16px 18px; }
+  .hero--overlay .hero-copy { max-width: 660px; padding: 0 48px 44px; }
+  .hero--overlay .eyebrow { margin-bottom: 16px; font-size: 12.5px; }
+  .hero--overlay .hero-title,
+  html[lang="ko"] .hero--overlay .hero-title,
+  html:is([lang="zh-CN"], [lang="zh-TW"]) .hero--overlay .hero-title {
+    margin-bottom: 14px; font-size: clamp(36px, 3.8vw, 46px); line-height: 1.22;
+  }
+  html[lang="en"] .hero--overlay .hero-title { font-size: clamp(30px, 3.2vw, 40px); }
+  .hero--overlay .hero-lead { max-width: 580px; font-size: 15.5px; line-height: 1.75; }
+}
