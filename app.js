@@ -116,8 +116,8 @@
       },
       footer: { summary: "首尔 · 韩国中文陪同翻译" },
       mobile: { email: "邮件", wechat: "微信咨询" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "扫码添加微信", lead: "发送服务项目、日期与地点，我们会确认档期与服务范围。", tip: "委托之前，先申请免费事前咨询。", download: "保存二维码" },
-      toast: { copied: "咨询模板已复制" }
+      modal: { kicker: "WECHAT CONSULTATION", title: "扫码添加微信", lead: "发送服务项目、日期与地点，我们会确认档期与服务范围。", tip: "委托之前，先申请免费事前咨询。", download: "保存二维码", open: "打开微信添加好友", copyLink: "复制微信链接", downloadWa: "保存 WhatsApp 二维码" },
+      toast: { copied: "咨询模板已复制", linkCopied: "微信链接已复制" }
     },
     "zh-TW": {
       meta: {
@@ -231,8 +231,8 @@
       },
       footer: { summary: "首爾 · 韓國中文隨行口譯" },
       mobile: { email: "郵件", wechat: "微信諮詢" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "掃碼加入微信好友", lead: "傳送服務項目、日期與地點，我們會確認檔期與服務範圍。", tip: "委託之前，先申請免費事前諮詢。", download: "儲存QR Code" },
-      toast: { copied: "諮詢模板已複製" }
+      modal: { kicker: "WECHAT CONSULTATION", title: "掃碼加入微信好友", lead: "傳送服務項目、日期與地點，我們會確認檔期與服務範圍。", tip: "委託之前，先申請免費事前諮詢。", download: "儲存QR Code", open: "開啟微信加入好友", copyLink: "複製微信連結", downloadWa: "儲存 WhatsApp QR Code" },
+      toast: { copied: "諮詢模板已複製", linkCopied: "微信連結已複製" }
     },
     ko: {
       meta: {
@@ -355,9 +355,9 @@
       },
       footer: { summary: "서울 · 중국어(간체·번체) 통역사 호출" },
       mobile: { email: "이메일", wechat: "위챗 상담" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "위챗 QR로 추가", lead: "업종, 날짜와 장소를 보내 주시면 일정과 서비스 범위를 확인합니다.", tip: "의뢰 전 무료 사전 상담을 신청해 보세요.", download: "QR 이미지 저장" },
+      modal: { kicker: "WECHAT CONSULTATION", title: "위챗 QR로 추가", lead: "업종, 날짜와 장소를 보내 주시면 일정과 서비스 범위를 확인합니다.", tip: "의뢰 전 무료 사전 상담을 신청해 보세요.", download: "QR 이미지 저장", open: "위챗 열어서 추가하기", copyLink: "위챗 링크 복사", downloadWa: "WhatsApp QR 저장" },
       phone: { call: "전화 상담", sms: "문자 상담", note: "휴대폰에서 누르면 바로 연결됩니다.", smsBody: "[제이스타 통역 문의]\n업종·요청 업무：\n날짜와 시작 시각(한국 기준)：\n장소(지역)：\n예상 소요 시간：\n인원：" },
-      toast: { copied: "문의 양식을 복사했습니다" }
+      toast: { copied: "문의 양식을 복사했습니다", linkCopied: "위챗 링크를 복사했습니다" }
     },
     en: {
       meta: {
@@ -471,8 +471,8 @@
       },
       footer: { summary: "Seoul · Mandarin–Korean interpreting" },
       mobile: { email: "Email", wechat: "WeChat" },
-      modal: { kicker: "WECHAT CONSULTATION", title: "Add us on WeChat", lead: "Send the service, date, and location, and we will confirm availability and the service scope.", tip: "Ask for a free pre-consultation before you book.", download: "Save QR code" },
-      toast: { copied: "Inquiry template copied" }
+      modal: { kicker: "WECHAT CONSULTATION", title: "Add us on WeChat", lead: "Send the service, date, and location, and we will confirm availability and the service scope.", tip: "Ask for a free pre-consultation before you book.", download: "Save QR code", open: "Open WeChat to add us", copyLink: "Copy WeChat link", downloadWa: "Save WhatsApp QR code" },
+      toast: { copied: "Inquiry template copied", linkCopied: "WeChat link copied" }
     }
   };
 
@@ -547,15 +547,15 @@
     if (lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus();
   };
 
-  const showToast = () => {
+  const showToast = (message) => {
     if (!toast) return;
+    if (message) toast.textContent = message;
     toast.classList.add("is-visible");
     window.clearTimeout(toastTimer);
     toastTimer = window.setTimeout(() => toast.classList.remove("is-visible"), 1800);
   };
 
-  const copyInquiryTemplate = async () => {
-    const text = translations[activeLanguage].contact.templateText;
+  const copyText = async (text, toastMessage) => {
     let copied = false;
     try {
       if (navigator.clipboard && window.isSecureContext) {
@@ -575,8 +575,10 @@
       copied = document.execCommand("copy");
       helper.remove();
     }
-    if (copied) showToast();
+    if (copied) showToast(toastMessage);
   };
+
+  const copyInquiryTemplate = () => copyText(translations[activeLanguage].contact.templateText, translations[activeLanguage].toast.copied);
 
   menuToggle?.addEventListener("click", toggleMenu);
   primaryNav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
@@ -597,6 +599,8 @@
     if (lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus();
   }));
   document.getElementById("copyTemplate")?.addEventListener("click", copyInquiryTemplate);
+  document.querySelectorAll("[data-copy-wechat-link]").forEach((button) => button.addEventListener("click", () =>
+    copyText("https://u.wechat.com/kKzea72fQsFfkO8_5S6Nk3s?s=2", translations[activeLanguage].toast.linkCopied)));
 
   // Korean page: tel:/sms: links are built on click so the number is never present in the page source.
   const contactNumber = () => ["010", "57", "755", "855"].join("");

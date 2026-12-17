@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "guide"
 SITE = "https://jstarkorea.com"
-CSS_V = "20261216-guide3"
+CSS_V = "20261217-contact1"
 
 LANGS = {
     "zh-CN": dict(prefix="", home="index.html", checklist="assets/checklist-zh.pdf",
@@ -213,6 +213,11 @@ def modals(depth):
       <button class="modal-close" type="button" data-close-wechat aria-label="Close"><span></span><span></span></button>
       <p class="section-kicker">WECHAT CONSULTATION</p><h2 id="wechat-title">扫码添加微信</h2>
       <div class="modal-qr"><img src="{r}assets/wechat-qr-640.png" alt="Jstar 微信二维码" width="640" height="640" loading="lazy" decoding="async" /></div>
+      <div class="modal-actions">
+        <a class="button button--primary" href="https://u.wechat.com/kKzea72fQsFfkO8_5S6Nk3s?s=2" target="_blank" rel="noopener" data-track="contact_cta" data-channel="wechat"><span data-i18n="modal.open">打开微信添加好友</span></a>
+        <button class="button button--ghost" type="button" data-copy-wechat-link data-track="contact_cta" data-channel="wechat"><span data-i18n="modal.copyLink">复制微信链接</span></button>
+        <a class="button button--ghost" href="{r}assets/jstarstudio-wechat-qr.png" download="jstarstudio-wechat-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.download">保存二维码</span></a>
+      </div>
     </div>
   </div>
   <div class="modal" id="whatsappModal" aria-hidden="true">
@@ -221,6 +226,7 @@ def modals(depth):
       <button class="modal-close" type="button" data-close-whatsapp aria-label="Close"><span></span><span></span></button>
       <p class="section-kicker">WHATSAPP CONSULTATION</p><h2 id="whatsapp-title">WhatsApp</h2>
       <div class="modal-qr"><img src="{r}assets/whatsapp-qr.png" alt="Jstar WhatsApp QR" width="640" height="640" loading="lazy" decoding="async" /></div>
+      <div class="modal-actions"><a class="button button--dark" href="{r}assets/whatsapp-qr.png" download="jstar-whatsapp-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.downloadWa">保存 WhatsApp 二维码</span></a></div>
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>"""
@@ -259,7 +265,7 @@ def page(lang, depth, title, desc, canonical, hreflangs, main_html, og_image, ex
   </main>
   {footer(lang, depth)}
   {modals(depth)}
-  <script src="{r}app.js?v=20261215-1" defer></script>
+  <script src="{r}app.js?v=20261217-contact1" defer></script>
 </body>
 </html>
 """
