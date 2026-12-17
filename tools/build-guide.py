@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "guide"
 SITE = "https://jstarkorea.com"
-CSS_V = "20261217-contact1"
+CSS_V = "20261217-contact2"
 
 LANGS = {
     "zh-CN": dict(prefix="", home="index.html", checklist="assets/checklist-zh.pdf",
@@ -226,7 +226,11 @@ def modals(depth):
       <button class="modal-close" type="button" data-close-whatsapp aria-label="Close"><span></span><span></span></button>
       <p class="section-kicker">WHATSAPP CONSULTATION</p><h2 id="whatsapp-title">WhatsApp</h2>
       <div class="modal-qr"><img src="{r}assets/whatsapp-qr.png" alt="Jstar WhatsApp QR" width="640" height="640" loading="lazy" decoding="async" /></div>
-      <div class="modal-actions"><a class="button button--dark" href="{r}assets/whatsapp-qr.png" download="jstar-whatsapp-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.downloadWa">保存 WhatsApp 二维码</span></a></div>
+      <div class="modal-actions">
+        <a class="button button--primary" href="https://wa.me/qr/KRFJFRHDQ4R2J1?s=p" target="_blank" rel="noopener" data-track="contact_cta" data-channel="whatsapp"><span data-i18n="modal.openWa">打开 WhatsApp 聊天</span></a>
+        <button class="button button--ghost" type="button" data-copy-whatsapp-link data-track="contact_cta" data-channel="whatsapp"><span data-i18n="modal.copyWa">复制 WhatsApp 链接</span></button>
+        <a class="button button--ghost" href="{r}assets/whatsapp-qr.png" download="jstar-whatsapp-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.downloadWa">保存 WhatsApp 二维码</span></a>
+      </div>
     </div>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>"""
@@ -265,7 +269,7 @@ def page(lang, depth, title, desc, canonical, hreflangs, main_html, og_image, ex
   </main>
   {footer(lang, depth)}
   {modals(depth)}
-  <script src="{r}app.js?v=20261217-contact1" defer></script>
+  <script src="{r}app.js?v=20261217-contact2" defer></script>
 </body>
 </html>
 """

@@ -166,7 +166,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap" />
-  <link rel="stylesheet" href="../styles.css?v=20261217-contact1" />
+  <link rel="stylesheet" href="../styles.css?v=20261217-contact2" />
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">주요 콘텐츠로 이동</a>
@@ -524,11 +524,15 @@
       <button class="modal-close" type="button" data-close-whatsapp aria-label="Close"><span></span><span></span></button>
       <p class="section-kicker">WHATSAPP CONSULTATION</p><h2 id="whatsapp-title">WhatsApp QR로 추가</h2><p>업종, 날짜와 장소를 보내 주시면 일정과 서비스 범위를 확인합니다.</p>
       <div class="modal-qr"><img src="../assets/whatsapp-qr.png" alt="Jstar WhatsApp QR" width="640" height="640" loading="lazy" decoding="async" /></div>
-      <div class="modal-actions"><a class="button button--dark" href="../assets/whatsapp-qr.png" download="jstar-whatsapp-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.downloadWa">WhatsApp QR 저장</span></a></div>
+      <div class="modal-actions">
+        <a class="button button--primary" href="https://wa.me/qr/KRFJFRHDQ4R2J1?s=p" target="_blank" rel="noopener" data-track="contact_cta" data-channel="whatsapp"><span data-i18n="modal.openWa">WhatsApp 열어서 채팅하기</span></a>
+        <button class="button button--ghost" type="button" data-copy-whatsapp-link data-track="contact_cta" data-channel="whatsapp"><span data-i18n="modal.copyWa">WhatsApp 링크 복사</span></button>
+        <a class="button button--ghost" href="../assets/whatsapp-qr.png" download="jstar-whatsapp-qr.png" data-track="contact_cta" data-channel="download"><span data-i18n="modal.downloadWa">WhatsApp QR 저장</span></a>
+      </div>
     </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite" data-i18n="toast.copied">문의 양식을 복사했습니다</div>
-  <script src="../app.js?v=20261217-contact1" defer></script>
+  <script src="../app.js?v=20261217-contact2" defer></script>
 </body>
 </html>
