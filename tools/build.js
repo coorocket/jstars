@@ -14,7 +14,7 @@ const vm = require("vm");
 const CONFIG = {
   ORIGIN: "https://jstarkorea.com", // new domain: change only this value
   LASTMOD: "2026-11-23", // fixed string (date of the PR); never read the clock
-  ASSET_VERSION: "20261217-hero3", // styles.css?v= / app.js?v=
+  ASSET_VERSION: "20261217-hero4", // styles.css?v= / app.js?v=
   GA_ID: "", // empty: no gtag script is loaded
   INSTAGRAM_URL: "", // empty: no Instagram button; WeChat stays the zh-TW primary button
 };

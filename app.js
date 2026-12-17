@@ -16,7 +16,8 @@
       nav: { services: "服务", approach: "三个坚持", rates: "费用", faq: "FAQ", contact: "微信咨询" },
       hero: {
         eyebrow: "首尔 · 韩语–普通话专业口译｜医美·个人色彩·商务·VIP 陪同",
-        title: "精准的医疗口译是基本功，<br><em>还要会看现场、问到点子上。</em>",
+        title1: "精准的医疗口译是基本功，",
+        title2: "还要会看现场、问到点子上。",
         lead: "您已经有心仪的医院了吗？无论您来自中国大陆、香港、台湾还是海外，我们都会站在您这边，口译并确认那家医院的项目、剂量、费用和条件。院长快速带过的地方、报价单上小字写的条件、同意书里含糊的句子，都会当场追问清楚，您理解了，才进行下一步。",
         step1: { label: "咨询时", text: "项目与费用，确认第一次" },
         step2: { label: "进行前", text: "开始之前，确认第二次" },
@@ -133,7 +134,8 @@
       nav: { services: "服務", approach: "三個堅持", rates: "費用", faq: "FAQ", contact: "微信諮詢" },
       hero: {
         eyebrow: "首爾 · 韓語–普通話專業口譯｜醫美·個人色彩·商務·VIP 陪同",
-        title: "精準的醫療口譯是基本功，<br><em>還要會看現場、問到點子上。</em>",
+        title1: "精準的醫療口譯是基本功，",
+        title2: "還要會看現場、問到點子上。",
         lead: "您已經有心儀的醫院了嗎？無論您來自台灣、香港、中國大陸還是海外，我們都會站在您這邊，口譯並確認那家醫院的項目、劑量、費用和條件。院長快速帶過的地方、報價單上小字寫的條件、同意書裡含糊的句子，都會當場追問清楚，您理解了，才進行下一步。口譯語言為普通話（華語），不含粵語口譯。",
         step1: { label: "諮詢時", text: "項目與費用，確認第一次" },
         step2: { label: "進行前", text: "開始之前，確認第二次" },
@@ -251,7 +253,8 @@
       nav: { services: "업종별 통역", process: "부르는 법", rates: "요금", interpreter: "통역사", faq: "FAQ", contact: "위챗 상담" },
       hero: {
         eyebrow: "중국어 현장 통역 요청 · 병원·뷰티샵·기업 담당자 전용",
-        title: "중국 고객 상담이 잡혔는데,<br><em>중국어 담당자가 없으신가요?</em>",
+        title1: "중국 고객 상담이 잡혔는데,",
+        title2: "중국어 담당자가 없으신가요?",
         lead: "중국 고객 상담이 잡힌 병원·뷰티숍·업체 담당자분, 일정·지역·행사 유형을 보내 주세요. 배정 가능 여부부터 확인해 드립니다.",
         step1: { label: "필요한 날, 필요한 시간만", text: "중국어 직원을 따로 뽑지 않아도 됩니다." },
         step2: { label: "자료를 미리 읽고 갑니다", text: "가격표·동의서를 먼저 받아 현장에서 말이 막히지 않습니다." },
@@ -379,7 +382,8 @@
       nav: { services: "Services", approach: "Our promise", rates: "Rates", faq: "FAQ", contact: "WeChat" },
       hero: {
         eyebrow: "Korean–Mandarin Interpretation in Seoul · Clinics, Beauty, Business & VIP",
-        title: "Precise medical interpretation is the baseline.<br><em>Knowing what to ask, in the room, is the rest.</em>",
+        title1: "Precise medical interpretation is the baseline.",
+        title2: "Knowing what to ask, in the room, is the rest.",
         lead: "Already have a clinic in mind? We interpret between Korean and Mandarin (standard Chinese) — this page is in English for information only, interpretation itself is not English. We stand on your side and confirm the treatment, dosage, cost and conditions. The parts the doctor rushes past, the fine print on the quote, the vague line in the consent form — we ask on the spot, and only move on once you understand.",
         step1: { label: "At consultation", text: "Treatment and cost, confirmed once" },
         step2: { label: "Before it starts", text: "Confirmed a second time" },
