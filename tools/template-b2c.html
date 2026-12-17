@@ -35,52 +35,50 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="hero" aria-labelledby="hero-title">
-      <div class="hero-backdrop" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <h1 class="eyebrow"><span></span><span data-i18n="hero.eyebrow"></span></h1>
-          <p class="hero-title" id="hero-title" data-i18n-html="hero.title"></p>
-          <p class="hero-lead" data-i18n="hero.lead"></p>
-          <ul class="hero-steps">
-            <li><b data-i18n="hero.step1.label"></b><span data-i18n="hero.step1.text"></span></li>
-            <li><b data-i18n="hero.step2.label"></b><span data-i18n="hero.step2.text"></span></li>
-            <li><b data-i18n="hero.step3.label"></b><span data-i18n="hero.step3.text"></span></li>
-          </ul>
-          <div class="hero-actions">
-<!--@if primary-wechat-->
-            <button class="button button--primary" type="button" data-open-wechat data-track="hero_cta"><span data-i18n="hero.primary"></span><span aria-hidden="true">↗</span></button>
-            <a class="button button--ghost" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_sub"><span data-i18n="contact.email"></span></a>
-<!--@/if-->
-<!--@if primary-instagram-->
-            <a class="button button--primary" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" data-track="hero_cta" data-channel="instagram"><span data-i18n="hero.instagram"></span><span aria-hidden="true">↗</span></a>
-            <a class="button button--ghost" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_sub"><span data-i18n="contact.email"></span></a>
-<!--@/if-->
-<!--@if primary-email-->
-            <a class="button button--primary" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_cta"><span data-i18n="hero.primary"></span><span aria-hidden="true">↗</span></a>
-            <button class="button button--ghost" type="button" data-open-wechat data-track="hero_sub"><span data-i18n="contact.wechat"></span></button>
-<!--@/if-->
-<!--@if extra-instagram-->
-            <a class="button button--ghost" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" data-track="hero_sub" data-channel="instagram"><span data-i18n="hero.instagram"></span></a>
-<!--@/if-->
-          </div>
-          <p class="contact-note" data-i18n="hero.note"></p>
-          <div class="hero-actions hero-actions--secondary">
-            <a class="text-link" href="{{BASE}}assets/checklist-zh.pdf" download data-i18n-href="hero.secondaryHref" data-track="checklist_download"><span data-i18n="hero.secondary"></span><span aria-hidden="true">↓</span></a>
-          </div>
-          <div class="hero-reassurance" aria-label="Key benefits">
-            <span><i></i><span data-i18n="hero.point1"></span></span>
-            <span><i></i><span data-i18n="hero.point2"></span></span>
+    <section class="hero hero--overlay" id="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-card reveal">
+          <img class="hero-card__bg" src="{{BASE}}assets/hero-consult.webp" alt="" data-i18n-alt="hero.imageAlt" width="2048" height="1152" fetchpriority="high" />
+          <div class="hero-badge"><small data-i18n="hero.badgeKicker"></small><strong data-i18n="hero.badgeTitle"></strong><p data-i18n="hero.badgeText"></p></div>
+          <div class="hero-copy">
+            <h1 class="eyebrow"><span></span><span data-i18n="hero.eyebrow"></span></h1>
+            <p class="hero-title" id="hero-title" data-i18n-html="hero.title"></p>
+            <p class="hero-lead" data-i18n="hero.lead"></p>
           </div>
         </div>
-
-        <div class="hero-visual reveal reveal--delay">
-          <div class="hero-image-frame">
-            <img src="{{BASE}}assets/translation.webp" alt="" data-i18n-alt="hero.imageAlt" width="1024" height="1024" fetchpriority="high" />
-            <div class="image-label image-label--top"><span class="signal" aria-hidden="true"></span><span data-i18n="hero.availability"></span></div>
-            <div class="image-label image-label--bottom"><small data-i18n="hero.imageKicker"></small><strong data-i18n="hero.imageTitle"></strong></div>
+        <div class="hero-below reveal reveal--delay">
+          <ul class="hero-steps">
+          <li><b data-i18n="hero.step1.label"></b><span data-i18n="hero.step1.text"></span></li>
+          <li><b data-i18n="hero.step2.label"></b><span data-i18n="hero.step2.text"></span></li>
+          <li><b data-i18n="hero.step3.label"></b><span data-i18n="hero.step3.text"></span></li>
+          </ul>
+          <div class="hero-panel">
+            <div class="hero-actions">
+            <!--@if primary-wechat-->
+            <button class="button button--primary" type="button" data-open-wechat data-track="hero_cta"><span data-i18n="hero.primary"></span><span aria-hidden="true">↗</span></button>
+            <a class="button button--ghost" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_sub"><span data-i18n="contact.email"></span></a>
+            <!--@/if-->
+            <!--@if primary-instagram-->
+            <a class="button button--primary" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" data-track="hero_cta" data-channel="instagram"><span data-i18n="hero.instagram"></span><span aria-hidden="true">↗</span></a>
+            <a class="button button--ghost" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_sub"><span data-i18n="contact.email"></span></a>
+            <!--@/if-->
+            <!--@if primary-email-->
+            <a class="button button--primary" href="mailto:cmdlabkr@gmail.com?subject=Medical%20Interpretation%20Inquiry" data-track="hero_cta"><span data-i18n="hero.primary"></span><span aria-hidden="true">↗</span></a>
+            <button class="button button--ghost" type="button" data-open-wechat data-track="hero_sub"><span data-i18n="contact.wechat"></span></button>
+            <!--@/if-->
+            <!--@if extra-instagram-->
+            <a class="button button--ghost" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener" data-track="hero_sub" data-channel="instagram"><span data-i18n="hero.instagram"></span></a>
+            <!--@/if-->
+            </div>
+            <p class="contact-note" data-i18n="hero.note"></p>
+            <div class="hero-actions hero-actions--secondary">
+            <a class="text-link" href="{{BASE}}assets/checklist-zh.pdf" download data-i18n-href="hero.secondaryHref" data-track="checklist_download"><span data-i18n="hero.secondary"></span><span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-reassurance" aria-label="Key benefits">
+            <span><i></i><span data-i18n="hero.point1"></span></span>
+            <span><i></i><span data-i18n="hero.point2"></span></span>
+            </div>
           </div>
-          <div class="hero-stamp" aria-hidden="true"><span>JSTAR</span><b>中文 · 한국어</b><span>SEOUL</span></div>
         </div>
       </div>
 

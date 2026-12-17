@@ -14,7 +14,7 @@ const vm = require("vm");
 const CONFIG = {
   ORIGIN: "https://jstarkorea.com", // new domain: change only this value
   LASTMOD: "2026-11-23", // fixed string (date of the PR); never read the clock
-  ASSET_VERSION: "20261215-1", // styles.css?v= / app.js?v=
+  ASSET_VERSION: "20261217-hero2", // styles.css?v= / app.js?v=
   GA_ID: "", // empty: no gtag script is loaded
   INSTAGRAM_URL: "", // empty: no Instagram button; WeChat stays the zh-TW primary button
 };
@@ -140,7 +140,7 @@ function headSeo(page, dict) {
     name: "Jstar",
     alternateName: ["제이스타", "Jstar Studio"],
     url,
-    image: `${ORIGIN}/assets/translation.webp`,
+    image: `${ORIGIN}/assets/hero-consult.webp`,
     description,
     inLanguage: page.lang,
     email: "cmdlabkr@gmail.com",
