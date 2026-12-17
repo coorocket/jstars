@@ -1504,3 +1504,13 @@ html[lang="en"] .hero--overlay .hero-title { font-size: clamp(32px, 4.4vw, 54px)
   .contact-actions { grid-template-columns: 1fr; }
   .contact-actions .button { min-height: 54px; }
 }
+
+/* ---- Hero v4.4: English headline 2 lines / lead 3 lines (2026-12-17) ----
+   Same structure as zh: eyebrow (5-o'clock shadow) -> headline
+   2 lines -> lead laid out in 3 lines, below the faces. */
+@media (min-width: 851px) {
+  html[lang="en"] .hero--overlay .hero-title {
+    font-size: clamp(27px, 2.8vw, 34px); white-space: nowrap;
+  }
+  html[lang="en"] .hero--overlay .hero-lead { max-width: 780px; }
+}

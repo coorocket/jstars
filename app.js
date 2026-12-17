@@ -382,9 +382,9 @@
       nav: { services: "Services", approach: "Our promise", rates: "Rates", faq: "FAQ", contact: "WeChat" },
       hero: {
         eyebrow: "Korean–Mandarin Interpretation in Seoul · Clinics, Beauty, Business & VIP",
-        title1: "Precise medical interpretation is the baseline.",
-        title2: "Knowing what to ask, in the room, is the rest.",
-        lead: "Already have a clinic in mind? We interpret between Korean and Mandarin (standard Chinese) — this page is in English for information only, interpretation itself is not English. We stand on your side and confirm the treatment, dosage, cost and conditions. The parts the doctor rushes past, the fine print on the quote, the vague line in the consent form — we ask on the spot, and only move on once you understand.",
+        title1: "Precise medical interpretation is the baseline,",
+        title2: "knowing what to ask, in the room, is the rest.",
+        lead: "Already have a clinic in mind? We interpret Korean–Mandarin (not English) and stand on your side, confirming treatment, dosage, cost and conditions — asking on the spot about rushed explanations, fine print and vague consent lines, until you understand.",
         step1: { label: "At consultation", text: "Treatment and cost, confirmed once" },
         step2: { label: "Before it starts", text: "Confirmed a second time" },
         step3: { label: "Before you pay", text: "Items and amounts checked with you" },
