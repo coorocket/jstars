@@ -1514,3 +1514,10 @@ html[lang="en"] .hero--overlay .hero-title { font-size: clamp(32px, 4.4vw, 54px)
   }
   html[lang="en"] .hero--overlay .hero-lead { max-width: 780px; }
 }
+
+/* ---- Hero v4.5: tighter headline line spacing (2026-12-17) ---- */
+.hero--overlay .hero-title,
+html[lang="ko"] .hero--overlay .hero-title,
+html:is([lang="zh-CN"], [lang="zh-TW"]) .hero--overlay .hero-title,
+html[lang="en"] .hero--overlay .hero-title { line-height: 1.04; }
+.hero--overlay .hero-title.hero-title--line1 { margin-bottom: 0; }
