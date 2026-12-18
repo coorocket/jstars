@@ -279,11 +279,13 @@ def card(post, depth):
     c = LANGS[post["lang"]]
     r = rel(depth)
     img = post.get("image", c["og"])
+    category = html.escape(post.get("category", ""))
+    meta = f'<p class="guide-meta">{category}</p>' if category else ""
     return f"""<article class="guide-card">
           <a href="{r}{c['prefix']}guide/{post['slug']}/">
             <img src="{r}{img}" alt="{html.escape(post['title'])}" loading="lazy" decoding="async" />
             <div class="guide-card-body">
-              <p class="guide-meta">{html.escape(post.get('category',''))} · {post.get('date','')} · {post['read_min']}{c['read_min']}</p>
+              {meta}
               <h3>{html.escape(post['title'])}</h3>
               <p>{html.escape(post.get('description',''))}</p>
             </div>
