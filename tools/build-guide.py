@@ -11,10 +11,12 @@ Reads Markdown posts from content/guide/<slug>.<lang>.md and generates:
 Generated HTML is committed; GitHub Pages workflow stays untouched
 (it uploads the whole repo). Run: python3 tools/build-guide.py
 """
+import datetime
 import html
 import json
 import re
 import shutil
+from urllib.parse import urljoin
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -305,6 +307,53 @@ def cta_box(lang, depth, track):
       </aside>"""
 
 
+def build_rss(posts):
+    """Korean-only RSS 2.0 (/rss.xml). Same posts that the sitemap lists; deterministic
+    (dates come from front matter, never from the clock). Posts with `draft: true` are skipped."""
+    def rfc822(d):
+        dt = datetime.date.fromisoformat(d)
+        return f"{dt.strftime('%a')}, {dt.day:02d} {dt.strftime('%b %Y')} 00:00:00 +0900"
+
+    def absolutize(h, base):
+        def fix(m):
+            url = m.group(2)
+            if url.startswith(("#", "mailto:", "tel:", "sms:", "data:")):
+                return m.group(0)
+            return f'{m.group(1)}="{html.escape(urljoin(base, html.unescape(url)), quote=True)}"'
+        return re.sub(r'\b(src|href)="([^"]*)"', fix, h)
+
+    items, newest = [], ""
+    for post in posts:
+        if post.get("draft", "").lower() == "true" or not post.get("date"):
+            continue
+        link = f"{SITE}/ko/guide/{post['slug']}/"
+        body = absolutize("\n".join(md_to_blocks(post["body"], 3)), link)
+        newest = max(newest, post["date"])
+        items.append(f"""    <item>
+      <title>{html.escape(post['title'])}</title>
+      <link>{link}</link>
+      <guid isPermaLink="true">{link}</guid>
+      <pubDate>{rfc822(post['date'])}</pubDate>
+      <category>{html.escape(post.get('category', ''))}</category>
+      <description>{html.escape(post.get('description', ''))}</description>
+      <content:encoded><![CDATA[{body.replace(']]>', ']]]]><![CDATA[>')}]]></content:encoded>
+    </item>""")
+    c = LANGS["ko"]
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>{html.escape(c['list_title'])}</title>
+    <link>{SITE}/ko/guide/</link>
+    <description>{html.escape(c['list_lead'])}</description>
+    <language>ko</language>
+    <atom:link href="{SITE}/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>{rfc822(newest) if newest else ''}</lastBuildDate>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+
+
 def main():
     posts = [parse_post(p) for p in sorted(CONTENT.glob("*.md")) if p.name != "README.md"]
     by_lang = {lang: sorted([p for p in posts if p["lang"] == lang],
@@ -430,6 +479,7 @@ def main():
     else:
         s = s.replace("</urlset>", block + "\n</urlset>")
     sp.write_text(s, encoding="utf-8")
+    (ROOT / "rss.xml").write_text(build_rss(by_lang["ko"]), encoding="utf-8")
     print(f"posts={len(posts)} slugs={slugs}")
 
 
