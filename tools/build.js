@@ -15,7 +15,7 @@ const CONFIG = {
   ORIGIN: "https://jstarkorea.com", // new domain: change only this value
   LASTMOD: "2026-11-23", // fixed string (date of the PR); never read the clock
   ASSET_VERSION: "20261217-hero7", // styles.css?v= / app.js?v=
-  GA_ID: "", // empty: no gtag script is loaded
+  GA_ID: "G-NC1ZV4VBVX", // GA4 page_view only (no ad signals, no CTA events); empty: no gtag script is loaded
   INSTAGRAM_URL: "", // empty: no Instagram button; WeChat stays the zh-TW primary button
 };
 
@@ -189,11 +189,14 @@ function fontLinks(page) {
 `;
 }
 
+// Single page_view per load: no query/hash in the URL, referrer reduced to its origin, no ad signals.
+const GA_INLINE = 'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config",__ID__,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});var r="";try{if(document.referrer)r=new URL(document.referrer).origin+"/";}catch(e){}gtag("event","page_view",{page_location:location.origin+location.pathname,page_title:document.title,page_referrer:r});';
+
 function analytics() {
   const id = CONFIG.GA_ID;
   if (!id) return "";
   return `  <script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config",${JSON.stringify(id)});</script>`;
+  <script>${GA_INLINE.replace("__ID__", JSON.stringify(id))}</script>`;
 }
 
 function buildSitemap() {
