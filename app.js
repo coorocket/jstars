@@ -647,7 +647,7 @@
   };
   document.addEventListener("click", (event) => {
     const element = event.target instanceof Element ? event.target.closest("[data-track]") : null;
-    if (!element || typeof window.gtag !== "function") return;
+    if (!element || typeof window.gtag !== "function" || window.JSTARS_CTA_EVENTS !== true) return; // CTA events stay off until approved
     window.gtag("event", "cta_click", {
       cta_position: element.dataset.track,
       cta_channel: trackChannel(element),
