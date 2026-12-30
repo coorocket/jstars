@@ -410,7 +410,7 @@ def main():
       <p class="guide-meta">{html.escape(post.get('category',''))} · {post.get('date','')} · {post['read_min']}{c['read_min']}</p>
       <h1>{html.escape(post['title'])}</h1>
       <p class="guide-lead">{html.escape(post.get('description',''))}</p>
-      <img class="guide-hero-img" src="{rel(adepth)}{img}" alt="{html.escape(post['title'])}" />
+      <img class="guide-hero-img" src="{rel(adepth)}{img}" alt="{html.escape(post.get('image_alt') or post['title'])}" />
       <div class="guide-body">
       {body_html}
       </div>
